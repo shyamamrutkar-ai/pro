@@ -20,8 +20,6 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:var(--font-body);background:var(--cream);color:var(--dark);overflow-x:hidden}
-
-/* ── NAV ── */
 nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;transition:.3s;background:transparent}
 nav.scrolled{background:rgba(250,250,247,.96);backdrop-filter:blur(12px);box-shadow:var(--shadow)}
 .nav-logo{font-family:var(--font-head);font-size:1.5rem;font-weight:800;color:var(--teal);text-decoration:none}
@@ -40,8 +38,6 @@ nav.scrolled{background:rgba(250,250,247,.96);backdrop-filter:blur(12px);box-sha
 .mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:var(--cream);padding:20px 5%;box-shadow:var(--shadow);z-index:999;flex-direction:column;gap:16px}
 .mobile-menu a{color:var(--teal);text-decoration:none;font-weight:600;padding:8px 0;border-bottom:1px solid var(--mint)}
 .mobile-menu.open{display:flex}
-
-/* ── HERO ── */
 #hero{min-height:100vh;background:linear-gradient(135deg,var(--teal) 0%,var(--teal-mid) 60%,#0D4A4A 100%);display:flex;align-items:center;padding:100px 5% 60px;position:relative;overflow:hidden}
 #hero::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(200,150,44,.15) 0%,transparent 70%);border-radius:50%}
 #hero::after{content:'';position:absolute;bottom:-30%;left:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(230,244,241,.08) 0%,transparent 70%);border-radius:50%}
@@ -73,36 +69,27 @@ h1.hero-title em{color:var(--amber-light);font-style:normal}
 .val.good{color:#4ade80}.val.warn{color:var(--amber-light)}.val.bad{color:#f87171}
 .hero-social-proof{display:flex;align-items:center;gap:8px;margin-top:20px}
 .hero-avatars{display:flex}
-.hero-avatars img{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.3);margin-left:-8px;object-fit:cover;background:var(--teal-light)}
 .hero-social-proof p{color:rgba(255,255,255,.7);font-size:.78rem}
 .hero-social-proof strong{color:#fff}
 .floating-badge{position:absolute;background:#fff;border-radius:10px;padding:8px 14px;box-shadow:0 8px 30px rgba(0,0,0,.2);font-size:.78rem;font-weight:700;color:var(--teal)}
 .floating-badge.top{top:-16px;right:20px}
 .floating-badge.bottom{bottom:-14px;left:20px;color:var(--green)}
-
-/* ── TRUST BAR ── */
 #trust{background:#fff;padding:40px 5%;border-bottom:1px solid var(--mint)}
 .trust-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-around;flex-wrap:wrap;gap:24px}
 .trust-stat{text-align:center}
 .trust-stat .num{font-family:var(--font-head);font-size:2rem;font-weight:800;color:var(--teal);display:block}
 .trust-stat .lbl{font-size:.82rem;color:var(--gray);margin-top:4px}
-
-/* ── SECTION COMMONS ── */
 section{padding:80px 5%}
 .section-inner{max-width:1100px;margin:0 auto}
 .section-tag{display:inline-block;background:var(--mint);color:var(--teal);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:16px}
 h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;color:var(--teal);line-height:1.2;margin-bottom:16px}
 .section-sub{font-size:1.05rem;color:var(--gray);max-width:600px;line-height:1.7}
-
-/* ── PROBLEM ── */
 #problem{background:var(--mint)}
 .problem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:48px}
 .problem-card{background:#fff;border-radius:16px;padding:24px;border-left:4px solid var(--amber)}
 .problem-card .icon{font-size:1.8rem;margin-bottom:12px}
 .problem-card h4{font-family:var(--font-head);font-size:1.05rem;font-weight:700;color:var(--teal);margin-bottom:8px}
 .problem-card p{font-size:.88rem;color:var(--gray);line-height:1.6}
-
-/* ── HOW IT WORKS ── */
 #how{background:var(--teal);padding:80px 5%}
 #how .section-title{color:#fff}
 #how .section-tag{background:rgba(230,244,241,.2);color:var(--mint)}
@@ -113,16 +100,12 @@ h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem)
 .step-num{width:64px;height:64px;border-radius:50%;background:var(--amber);color:#fff;font-family:var(--font-head);font-size:1.4rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 20px}
 .step h4{color:#fff;font-family:var(--font-head);font-size:1rem;font-weight:700;margin-bottom:8px}
 .step p{color:rgba(255,255,255,.65);font-size:.85rem;line-height:1.6}
-
-/* ── FEATURES ── */
 .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:48px}
 .feature-card{background:#fff;border-radius:16px;padding:24px;border:1px solid var(--mint);transition:.25s;cursor:default}
 .feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--amber)}
 .feature-icon{width:48px;height:48px;border-radius:12px;background:var(--mint);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:16px}
 .feature-card h4{font-family:var(--font-head);font-size:1rem;color:var(--teal);font-weight:700;margin-bottom:8px}
 .feature-card p{font-size:.85rem;color:var(--gray);line-height:1.6}
-
-/* ── CALCULATOR ── */
 #calculator{background:var(--teal)}
 #calculator .section-title{color:#fff}
 #calculator .section-tag{background:rgba(230,244,241,.2);color:var(--mint)}
@@ -146,8 +129,6 @@ h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem)
 .calc-btn.primary:hover{background:var(--amber-light);transform:translateY(-1px)}
 .calc-btn.secondary{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
 .calc-btn.secondary:hover{background:rgba(255,255,255,.2)}
-
-/* ── RESULTS ── */
 #results-section{display:none;margin-top:32px}
 .results-top{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:center;margin-bottom:32px}
 .results-ring-wrap{text-align:center}
@@ -173,8 +154,6 @@ h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem)
 .premium-blur-notice{background:rgba(200,150,44,.15);border:1px solid rgba(200,150,44,.4);border-radius:14px;padding:20px;text-align:center;margin-top:20px}
 .premium-blur-notice p{color:rgba(255,255,255,.8);font-size:.88rem;margin-bottom:12px}
 .results-actions{display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap}
-
-/* ── PRICING ── */
 #pricing{background:var(--gray-light)}
 .pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:48px;max-width:800px;margin-left:auto;margin-right:auto}
 .pricing-card{background:#fff;border-radius:20px;padding:36px;border:2px solid transparent;transition:.3s;position:relative}
@@ -195,8 +174,6 @@ h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem)
 .btn-pricing.free:hover{background:#d0ece8}
 .btn-pricing.pro{background:var(--amber);color:#fff}
 .btn-pricing.pro:hover{background:var(--amber-light);transform:translateY(-1px)}
-
-/* ── TESTIMONIALS ── */
 .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:48px}
 .testi-card{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--mint)}
 .testi-stars{color:var(--amber);font-size:1rem;margin-bottom:14px}
@@ -205,8 +182,6 @@ h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem)
 .testi-avatar{width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:800;font-size:1rem;flex-shrink:0}
 .testi-info .name{font-weight:700;font-size:.9rem;color:var(--teal)}
 .testi-info .role{font-size:.78rem;color:var(--gray)}
-
-/* ── FAQ ── */
 #faq{background:var(--gray-light)}
 .faq-list{max-width:720px;margin:40px auto 0;display:flex;flex-direction:column;gap:12px}
 .faq-item{background:#fff;border-radius:14px;border:1px solid var(--mint);overflow:hidden}
@@ -216,16 +191,12 @@ h2.section-title{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.6rem)
 .faq-a{max-height:0;overflow:hidden;transition:.4s ease;padding:0 22px}
 .faq-item.open .faq-a{max-height:300px;padding:0 22px 18px}
 .faq-a p{font-size:.88rem;color:var(--gray);line-height:1.7}
-
-/* ── CTA SECTION ── */
 #cta-final{background:linear-gradient(135deg,var(--teal) 0%,var(--teal-mid) 100%);padding:80px 5%;text-align:center}
 #cta-final h2{font-family:var(--font-head);font-size:clamp(1.8rem,4vw,2.8rem);color:#fff;margin-bottom:16px}
 #cta-final p{color:rgba(255,255,255,.75);font-size:1.05rem;max-width:580px;margin:0 auto 36px}
 .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .whatsapp-btn{display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;padding:13px 28px;border-radius:10px;font-family:var(--font-body);font-weight:700;font-size:.95rem;text-decoration:none;transition:.25s;border:none;cursor:pointer}
 .whatsapp-btn:hover{background:#1ebe57;transform:translateY(-2px)}
-
-/* ── FOOTER ── */
 footer{background:var(--dark);padding:60px 5% 30px}
 .footer-inner{max-width:1100px;margin:0 auto}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
@@ -239,12 +210,10 @@ footer{background:var(--dark);padding:60px 5% 30px}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
 .footer-col ul li a{color:rgba(255,255,255,.5);text-decoration:none;font-size:.85rem;transition:.2s}
 .footer-col ul li a:hover{color:var(--amber)}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 .footer-bottom p{color:rgba(255,255,255,.35);font-size:.8rem}
 .footer-bottom a{color:rgba(255,255,255,.35);text-decoration:none;font-size:.8rem}
 .footer-bottom a:hover{color:var(--amber)}
-
-/* ── MODALS ── */
 .modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);z-index:2000;align-items:center;justify-content:center;padding:20px}
 .modal-overlay.open{display:flex}
 .modal{background:#fff;border-radius:20px;padding:36px;max-width:480px;width:100%;position:relative;max-height:90vh;overflow-y:auto}
@@ -267,8 +236,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
 .divider{text-align:center;color:var(--gray);font-size:.82rem;margin:4px 0;position:relative}
 .divider::before,.divider::after{content:'';position:absolute;top:50%;width:40%;height:1px;background:var(--gray-light)}
 .divider::before{left:0}.divider::after{right:0}
-
-/* ── PAYMENT MODAL ── */
 #payment-modal .modal{max-width:440px}
 .payment-amount{text-align:center;margin-bottom:20px}
 .payment-amount .amt{font-family:var(--font-head);font-size:2rem;font-weight:800;color:var(--teal)}
@@ -286,8 +253,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
 .payment-verify input{border:1.5px solid var(--gray-light);border-radius:8px;padding:10px 14px;font-family:var(--font-body);font-size:.9rem;outline:none;width:100%}
 .payment-verify input:focus{border-color:var(--teal)}
 .payment-note{font-size:.78rem;color:var(--gray);text-align:center;margin-top:8px}
-
-/* ── ACCOUNT DASHBOARD ── */
 #account-modal .modal{max-width:640px}
 .account-header{display:flex;align-items:center;gap:16px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--gray-light)}
 .account-avatar{width:56px;height:56px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:1.4rem;font-weight:800;flex-shrink:0}
@@ -303,16 +268,10 @@ footer{background:var(--dark);padding:60px 5% 30px}
 .history-item .score{font-family:var(--font-head);font-size:1.1rem;font-weight:800;color:var(--teal)}
 .btn-danger{background:transparent;border:1.5px solid var(--red);color:var(--red);padding:8px 20px;border-radius:8px;font-family:var(--font-body);font-weight:600;font-size:.85rem;cursor:pointer;transition:.2s}
 .btn-danger:hover{background:var(--red);color:#fff}
-
-/* ── TOAST ── */
 #toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--teal);color:#fff;padding:12px 28px;border-radius:10px;font-size:.88rem;font-weight:600;z-index:9999;opacity:0;transition:.3s;pointer-events:none}
 #toast.show{transform:translateX(-50%) translateY(0);opacity:1}
-
-/* ── ANIMATIONS ── */
 .fade-in{opacity:0;transform:translateY(20px);transition:.6s ease}
 .fade-in.visible{opacity:1;transform:translateY(0)}
-
-/* ── RESPONSIVE ── */
 @media(max-width:900px){
   .hero-inner{flex-direction:column;gap:40px}
   .hero-card{flex:none;width:100%;max-width:380px}
@@ -331,6 +290,21 @@ footer{background:var(--dark);padding:60px 5% 30px}
   .pricing-grid{grid-template-columns:1fr}
 }
 </style>
+
+<!-- ═══════════════════════════════════════════════════
+     MICROSOFT CLARITY — Visitor Recording & Heatmaps
+     Records how real visitors use BizMirror.
+     View your recordings at: clarity.microsoft.com
+     Project ID: w6w2gkycsq
+════════════════════════════════════════════════════ -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w6w2gkycsq");
+</script>
+
 </head>
 <body>
 
@@ -484,8 +458,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
         <div class="calc-step-dot" id="dot-2" data-t="dot2">2 · Your Numbers</div>
         <div class="calc-step-dot" id="dot-3" data-t="dot3">3 · BizScore Report</div>
       </div>
-
-      <!-- STEP 1 -->
       <div class="calc-pane active" id="pane-1">
         <div class="calc-row">
           <div class="calc-group">
@@ -534,8 +506,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
           <button class="calc-btn primary" onclick="nextStep(1)" data-t="btn_next">Next →</button>
         </div>
       </div>
-
-      <!-- STEP 2 -->
       <div class="calc-pane" id="pane-2">
         <div class="calc-row">
           <div class="calc-group">
@@ -578,8 +548,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
           <button class="calc-btn primary" onclick="calculateScore()" data-t="btn_calc">Calculate My BizScore →</button>
         </div>
       </div>
-
-      <!-- STEP 3 / RESULTS -->
       <div class="calc-pane" id="pane-3">
         <div id="results-section">
           <div class="results-top">
@@ -768,7 +736,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
       <button class="modal-tab active" id="tab-login" onclick="switchTab('login')" data-t="tab_login">Login</button>
       <button class="modal-tab" id="tab-signup" onclick="switchTab('signup')" data-t="tab_signup">Sign Up</button>
     </div>
-    <!-- LOGIN -->
     <div id="form-login" class="modal-form">
       <div class="form-group"><label data-t="lbl_email">Email Address</label><input type="email" id="login-email" placeholder="you@example.com"/></div>
       <div class="form-group"><label data-t="lbl_pass">Password</label><input type="password" id="login-pass" placeholder="Your password"/></div>
@@ -777,7 +744,6 @@ footer{background:var(--dark);padding:60px 5% 30px}
       <div class="divider" data-t="or_divider">or</div>
       <button class="btn-full" style="background:var(--mint);color:var(--teal)" onclick="switchTab('signup')" data-t="btn_create_acc">Create New Account</button>
     </div>
-    <!-- SIGNUP -->
     <div id="form-signup" class="modal-form" style="display:none">
       <div class="calc-row" style="gap:12px">
         <div class="form-group"><label data-t="lbl_fname">First Name</label><input type="text" id="su-fname" placeholder="Ramesh"/></div>
@@ -842,680 +808,54 @@ footer{background:var(--dark);padding:60px 5% 30px}
 </div>
 
 <script>
-// ══════════════════════════════════
-// LANGUAGE SYSTEM
-// ══════════════════════════════════
-const LANG = {
-en:{
-  nav_problem:"Problem",nav_how:"How It Works",nav_calc:"BizScore",nav_pricing:"Pricing",nav_faq:"FAQ",
-  nav_login:"Login",nav_cta:"Get Free BizScore",
-  hero_badge:"India's First MSME Benchmark Network",
-  hero_title:"Know if your business is <em>winning</em> or just surviving",
-  hero_sub:"63 million Indian business owners run on gut feel. BizMirror gives you an instant benchmark report — comparing your margins, rent, and staff costs to similar businesses in your city.",
-  hero_cta1:"Get My Free BizScore →",hero_cta2:"See How It Works",
-  prob_tag:"The Problem",prob_title:"Business owners are flying completely blind",
-  prob_sub:"Every day, crores of decisions are made with zero data. Is my rent too high? Are my margins normal? Am I overstaffed? No one knows — until now.",
-  pc1_h:"Overpaying on Rent",pc1_p:"72% of MSME owners don't know their rent-to-revenue ratio or whether it's normal for their city.",
-  pc2_h:"Wrong Staffing Costs",pc2_p:"Most owners staff based on feel — leading to overstaffing or poor service.",
-  pc3_h:"Unknown Profit Leak",pc3_p:"Profit leaks silently in COGS, shrinkage, and waste — owners only notice when it's too late.",
-  pc4_h:"No Peer Comparison",pc4_p:"There's no platform where a Pune owner can compare themselves to similar Pune businesses. Until now.",
-  how_tag:"How It Works",how_title:"Three steps to business clarity",how_sub:"No sign-up required for your free BizScore.",
-  step1_h:"Enter Your Metrics",step1_p:"8 numbers about your business — revenue, rent, staff, margins. 3 minutes.",
-  step2_h:"Instant Benchmark",step2_p:"Our engine compares you to verified MSME data for your industry and city.",
-  step3_h:"Get Your BizScore™",step3_p:"See your score, where you rank, and 3 specific recommendations to improve.",
-  feat_tag:"Features",feat_title:"Everything a business owner needs",
-  f1_h:"BizScore™ Report",f1_p:"A single 0–100 score reflecting your business health vs city peers.",
-  f2_h:"City-Level Benchmarks",f2_p:"Rent in Mumbai ≠ Jaipur. Our benchmarks adjust for your exact city tier.",
-  f3_h:"Metric Breakdown",f3_p:"See each ratio — margin, rent, COGS, staff — vs industry median.",
-  f4_h:"Actionable Recommendations",f4_p:"3 specific, ₹-denominated improvements for your numbers.",
-  f5_h:"100% Anonymous",f5_p:"Nothing is stored. Your data never leaves your browser.",
-  f6_h:"Monthly Tracking",f6_p:"Pro members can save and track BizScore month-over-month.",
-  f7_h:"CA Partner Network",f7_p:"Share your report with your CA for professional interpretation.",
-  f8_h:"40+ Industries",f8_p:"Restaurants, salons, retail, manufacturing — all covered.",
-  calc_tag:"Free Tool",calc_title:"Get Your BizScore™ — Free, Instant, Anonymous",calc_sub:"3 minutes. 8 numbers. Instant intelligence.",
-  dot1:"1 · Business Info",dot2:"2 · Your Numbers",dot3:"3 · BizScore Report",
-  lbl_industry:"Industry / Business Type",lbl_city:"City",lbl_stage:"Business Stage",lbl_employees:"Number of Employees",
-  lbl_rev:"Monthly Revenue (₹)",lbl_rent:"Monthly Rent (₹)",lbl_staff:"Monthly Staff Cost (₹)",lbl_cogs:"Monthly Material / COGS (₹)",
-  lbl_profit:"Monthly Net Profit (₹)",lbl_mkt:"Monthly Marketing Spend (₹)",
-  note_rev:"Total sales / income per month",note_rent:"Shop / office rent",note_staff:"Total salaries + wages",note_cogs:"Raw material / inventory cost",note_profit:"After all expenses",note_mkt:"Ads, pamphlets, social media",
-  btn_next:"Next →",btn_back:"← Back",btn_calc:"Calculate My BizScore →",
-  score_lbl:"Your BizScore™",
-  th_metric:"Metric",th_yours:"Yours",th_median:"Industry Median",th_status:"Status",
-  reco_head:"Top 3 Recommendations",
-  premium_notice_p:"🔒 <strong>Pro Members</strong> get full city-percentile ranking, all 8 metrics, historical tracking, and CA-ready PDF export.",
-  btn_upgrade:"Upgrade to Pro — ₹499/month",
-  btn_retake:"Recalculate",btn_save:"Save to Account",btn_share:"📤 Share on WhatsApp",
-  price_tag:"Pricing",price_title:"Start free. Go deeper when you're ready.",
-  price_sub:"BizMirror is free forever for your core BizScore.",
-  plan_free_name:"Free Forever",plan_free_period:"/always",plan_free_desc:"Perfect to understand your baseline performance.",
-  free_f1:"BizScore™ (0–100 score)",free_f2:"5-metric benchmark report",free_f3:"Top 3 recommendations",free_f4:"Industry + City comparison",free_f5:"Historical score tracking",free_f6:"Full 8-metric breakdown",free_f7:"City percentile ranking",free_f8:"CA-ready PDF export",
-  btn_free:"Get Free BizScore",popular_tag:"Most Popular",
-  plan_pro_name:"BizMirror Pro",plan_pro_period:"/month",plan_pro_desc:"For owners serious about data-driven growth.",
-  pro_f1:"Everything in Free",pro_f2:"Historical score tracking",pro_f3:"Full 8-metric breakdown",pro_f4:"City percentile ranking",pro_f5:"CA-ready PDF export",pro_f6:"Priority WhatsApp support",pro_f7:"Seasonal benchmark alerts",pro_f8:"Competitor gap analysis",
-  btn_pro:"Start Pro — ₹499/month",
-  testi_tag:"Success Stories",testi_title:"Real business owners. Real results.",
-  testi1_text:'"My rent was 28% of revenue and I had no idea. BizMirror showed the industry median is 14%. I renegotiated and saved ₹1.2 lakh a year."',
-  testi2_text:'"I thought my salon was doing okay. BizScore showed my staff cost ratio was 45% vs industry 28%. I restructured shifts and profit jumped 60% in 3 months."',
-  testi3_text:'"As a CA, I recommend BizMirror to all my clients before any financial review. It\'s a game-changer."',
-  faq_tag:"FAQ",faq_title:"Common questions",
-  faq1_q:"Is my data stored anywhere?",faq1_a:"No. BizMirror is 100% client-side. Your numbers are processed in your browser and never sent to any server.",
-  faq2_q:"Where does the benchmark data come from?",faq2_a:"From MSME Ministry reports, RBI sector surveys, NSSO Enterprise Surveys, and public filing data — updated annually.",
-  faq3_q:"How is the BizScore™ calculated?",faq3_a:"Weighted composite: Net Margin (35%), Rent (22%), Staff (20%), COGS (18%), Marketing (5%). Each scored vs industry benchmark.",
-  faq4_q:"How do I pay for the Pro plan?",faq4_a:"Pay via PhonePe, Google Pay, or any UPI app. Send screenshot on WhatsApp — Pro activated within 2 hours.",
-  faq5_q:"Can I use this if I'm not from India?",faq5_a:"Currently optimised for Indian MSMEs. Global benchmarking for SE Asia and GCC is on our roadmap.",
-  final_title:"Start with your free BizScore today",
-  final_sub:"Join 4,200+ business owners who make decisions with data, not guesswork.",
-  final_cta1:"Get Free BizScore →",final_cta2:"Chat on WhatsApp",
-  footer_desc:"India's first anonymous MSME benchmark network.",
-  footer_product:"Product",footer_bizscore:"Free BizScore",footer_pro:"BizMirror Pro",footer_feat:"Features",footer_signup:"Create Account",
-  footer_company:"Company",footer_about:"About Us",footer_blog:"Blog",footer_ca:"For CAs",footer_contact:"Contact",
-  footer_legal:"Legal",footer_privacy:"Privacy Policy",footer_terms:"Terms of Service",footer_refund:"Refund Policy",
-  footer_copy:"© 2025 BizMirror. All rights reserved. Made in India 🇮🇳",
-  auth_title:"Your BizMirror Account",auth_sub:"Save your BizScore history and track progress month-over-month.",
-  tab_login:"Login",tab_signup:"Sign Up",
-  lbl_email:"Email Address",lbl_pass:"Password",lbl_fname:"First Name",lbl_lname:"Last Name",lbl_phone:"Phone Number",
-  btn_login:"Login to My Account",or_divider:"or",btn_create_acc:"Create New Account",
-  btn_signup:"Create My Account",btn_already:"Already have an account? Login",
-  pay_title:"Upgrade to Pro",pay_sub:"Pay once, active for the full month. Cancel anytime.",
-  pay_period:"/month · BizMirror Pro",qr_text:"Scan with any UPI app\nPhonePe / GPay / Paytm",
-  upi_copy:"Tap to copy UPI ID",
-  pay_step1:"Step 1:",pay_step1_txt:"Open PhonePe / Google Pay / Paytm",
-  pay_step2:"Step 2:",pay_step2_txt:"Pay ₹499 to UPI ID above",
-  pay_step3:"Step 3:",pay_step3_txt:"Enter transaction ID below + your email",
-  pay_step4:"Step 4:",pay_step4_txt:"Pro access activated within 2 hours ✅",
-  btn_verify:"Submit & Activate Pro",
-  pay_success:"✅ Payment submitted! Pro account activates within 2 hours. Confirmation on WhatsApp.",
-  pay_note:"Questions? WhatsApp us:",
-  acc_title:"My Account",acc_history:"BizScore History",acc_upgrade:"Upgrade to Pro",btn_logout:"Logout",
-},
-hi:{
-  nav_problem:"समस्या",nav_how:"यह कैसे काम करता है",nav_calc:"बिज़स्कोर",nav_pricing:"मूल्य",nav_faq:"सवाल",
-  nav_login:"लॉगिन",nav_cta:"मुफ्त बिज़स्कोर पाएं",
-  hero_badge:"भारत का पहला MSME बेंचमार्क नेटवर्क",
-  hero_title:"जानें क्या आपका व्यापार <em>जीत</em> रहा है या बस चल रहा है",
-  hero_sub:"6.3 करोड़ भारतीय व्यापारी बिना डेटा के काम करते हैं। BizMirror आपको तुरंत रिपोर्ट देता है — आपके किराये, मार्जिन और स्टाफ खर्च की तुलना आपके शहर के समान व्यापारों से करता है।",
-  hero_cta1:"मेरा मुफ्त बिज़स्कोर पाएं →",hero_cta2:"कैसे काम करता है देखें",
-  prob_tag:"समस्या",prob_title:"व्यापारी बिल्कुल अंधे होकर चलते हैं",
-  prob_sub:"हर दिन करोड़ों फैसले बिना किसी डेटा के होते हैं। क्या मेरा किराया ज़्यादा है? क्या मेरा मुनाफा सामान्य है? अब तक कोई जवाब नहीं था।",
-  pc1_h:"किराये पर ज़्यादा खर्च",pc1_p:"72% MSME मालिकों को नहीं पता कि उनका किराया आय का कितना प्रतिशत है।",
-  pc2_h:"गलत स्टाफ खर्च",pc2_p:"अधिकतर मालिक अनुभव से स्टाफ रखते हैं, डेटा से नहीं।",
-  pc3_h:"अज्ञात मुनाफे की हानि",pc3_p:"मुनाफा चुपचाप लागत और बर्बादी में जाता है।",
-  pc4_h:"कोई तुलना नहीं",pc4_p:"पुणे का मालिक पुणे के समान व्यापारों से तुलना नहीं कर सकता था — अब तक।",
-  how_tag:"यह कैसे काम करता है",how_title:"तीन कदमों में व्यापार की स्पष्टता",how_sub:"मुफ्त बिज़स्कोर के लिए कोई रजिस्ट्रेशन नहीं।",
-  step1_h:"अपने आंकड़े दर्ज करें",step1_p:"आय, किराया, स्टाफ खर्च — 3 मिनट में।",
-  step2_h:"तुरंत बेंचमार्क",step2_p:"हमारा इंजन आपको आपके उद्योग और शहर के डेटा से तुलना करता है।",
-  step3_h:"अपना बिज़स्कोर™ पाएं",step3_p:"अपना स्कोर, रैंकिंग और 3 सुधार सुझाव देखें।",
-  feat_tag:"विशेषताएं",feat_title:"हर व्यापारी को चाहिए यह सब",
-  calc_tag:"मुफ्त टूल",calc_title:"अपना बिज़स्कोर™ पाएं — मुफ्त, तुरंत, गुप्त",calc_sub:"3 मिनट। 8 आंकड़े। तुरंत जानकारी।",
-  dot1:"1 · व्यापार जानकारी",dot2:"2 · आपके आंकड़े",dot3:"3 · बिज़स्कोर रिपोर्ट",
-  lbl_industry:"उद्योग / व्यापार का प्रकार",lbl_city:"शहर",lbl_stage:"व्यापार का चरण",lbl_employees:"कर्मचारियों की संख्या",
-  lbl_rev:"मासिक आय (₹)",lbl_rent:"मासिक किराया (₹)",lbl_staff:"मासिक स्टाफ खर्च (₹)",lbl_cogs:"मासिक सामग्री / COGS (₹)",
-  lbl_profit:"मासिक शुद्ध लाभ (₹)",lbl_mkt:"मासिक मार्केटिंग खर्च (₹)",
-  note_rev:"कुल बिक्री / आय प्रति माह",note_rent:"दुकान / कार्यालय का किराया",note_staff:"कुल वेतन",note_cogs:"कच्चा माल / इन्वेंटरी लागत",note_profit:"सभी खर्चों के बाद",note_mkt:"विज्ञापन, पम्फलेट, सोशल मीडिया",
-  btn_next:"अगला →",btn_back:"← वापस",btn_calc:"मेरा बिज़स्कोर गणना करें →",
-  score_lbl:"आपका बिज़स्कोर™",
-  th_metric:"मेट्रिक",th_yours:"आपका",th_median:"उद्योग औसत",th_status:"स्थिति",
-  reco_head:"शीर्ष 3 सुझाव",
-  premium_notice_p:"🔒 <strong>Pro सदस्य</strong> को पूरी सिटी रैंकिंग, 8 मेट्रिक्स और CA रिपोर्ट मिलती है।",
-  btn_upgrade:"Pro में अपग्रेड करें — ₹499/माह",
-  btn_retake:"फिर से गणना करें",btn_save:"खाते में सहेजें",btn_share:"📤 WhatsApp पर शेयर करें",
-  price_tag:"मूल्य",price_title:"मुफ्त से शुरू करें। जब तैयार हों, और जानें।",price_sub:"BizMirror का मूल बिज़स्कोर हमेशा के लिए मुफ्त है।",
-  plan_free_name:"हमेशा मुफ्त",plan_free_period:"/हमेशा",plan_free_desc:"अपनी बेसलाइन परफॉर्मेंस समझने के लिए।",
-  btn_free:"मुफ्त बिज़स्कोर पाएं",popular_tag:"सबसे लोकप्रिय",
-  plan_pro_name:"BizMirror Pro",plan_pro_period:"/माह",plan_pro_desc:"गंभीर व्यापारियों के लिए जो डेटा से निर्णय लेते हैं।",
-  btn_pro:"Pro शुरू करें — ₹499/माह",
-  testi_tag:"सफलता की कहानियां",testi_title:"असली व्यापारी। असली नतीजे।",
-  faq_tag:"अक्सर पूछे जाने वाले सवाल",faq_title:"सामान्य प्रश्न",
-  final_title:"आज ही अपना मुफ्त बिज़स्कोर पाएं",
-  final_sub:"4,200+ व्यापारियों से जुड़ें जो अब डेटा से निर्णय लेते हैं।",
-  final_cta1:"मुफ्त बिज़स्कोर पाएं →",final_cta2:"WhatsApp पर चैट करें",
-  auth_title:"आपका BizMirror खाता",auth_sub:"अपना बिज़स्कोर इतिहास सहेजें।",
-  tab_login:"लॉगिन",tab_signup:"रजिस्टर",
-  lbl_email:"ईमेल पता",lbl_pass:"पासवर्ड",lbl_fname:"पहला नाम",lbl_lname:"अंतिम नाम",lbl_phone:"फोन नंबर",
-  btn_login:"मेरे खाते में लॉगिन करें",or_divider:"या",btn_create_acc:"नया खाता बनाएं",
-  btn_signup:"मेरा खाता बनाएं",btn_already:"पहले से खाता है? लॉगिन करें",
-  pay_title:"Pro में अपग्रेड करें",pay_sub:"एक बार भुगतान, पूरे महीने एक्टिव।",
-  pay_period:"/माह · BizMirror Pro",qr_text:"किसी भी UPI ऐप से स्कैन करें\nPhonePe / GPay / Paytm",
-  upi_copy:"UPI ID कॉपी करने के लिए टैप करें",
-  pay_step1:"चरण 1:",pay_step1_txt:"PhonePe / Google Pay / Paytm खोलें",
-  pay_step2:"चरण 2:",pay_step2_txt:"ऊपर दिए UPI ID पर ₹499 भेजें",
-  pay_step3:"चरण 3:",pay_step3_txt:"नीचे transaction ID और ईमेल डालें",
-  pay_step4:"चरण 4:",pay_step4_txt:"2 घंटे में Pro एक्सेस मिलेगा ✅",
-  btn_verify:"जमा करें और Pro एक्टिव करें",
-  pay_success:"✅ भुगतान जमा किया गया! 2 घंटे में Pro खाता एक्टिव होगा।",
-  acc_title:"मेरा खाता",acc_history:"बिज़स्कोर इतिहास",acc_upgrade:"Pro में अपग्रेड करें",btn_logout:"लॉगआउट",
-},
-bn:{
-  nav_problem:"সমস্যা",nav_how:"কিভাবে কাজ করে",nav_calc:"বিজ়স্কোর",nav_pricing:"মূল্য",nav_faq:"প্রশ্ন",
-  nav_login:"লগইন",nav_cta:"বিনামূল্যে বিজ়স্কোর পান",
-  hero_badge:"ভারতের প্রথম MSME বেঞ্চমার্ক নেটওয়ার্ক",
-  hero_title:"জানুন আপনার ব্যবসা কি <em>এগিয়ে</em> নাকি শুধু টিকে আছে",
-  hero_sub:"৬.৩ কোটি ভারতীয় ব্যবসায়ী অনুমানের উপর নির্ভর করেন। BizMirror তাৎক্ষণিক রিপোর্ট দেয়।",
-  hero_cta1:"আমার বিনামূল্যে বিজ়স্কোর পান →",hero_cta2:"কিভাবে কাজ করে দেখুন",
-  prob_tag:"সমস্যা",prob_title:"ব্যবসায়ীরা সম্পূর্ণ অন্ধের মতো চলছেন",
-  how_tag:"কিভাবে কাজ করে",how_title:"তিন ধাপে ব্যবসার স্বচ্ছতা",how_sub:"বিনামূল্যে বিজ়স্কোরের জন্য নিবন্ধন প্রয়োজন নেই।",
-  step1_h:"আপনার তথ্য দিন",step1_p:"৮টি সংখ্যা — আয়, ভাড়া, কর্মী খরচ। ৩ মিনিট।",
-  step2_h:"তাৎক্ষণিক তুলনা",step2_p:"আমাদের সিস্টেম আপনাকে আপনার শিল্প ও শহরের সাথে তুলনা করে।",
-  step3_h:"আপনার বিজ়স্কোর™ পান",step3_p:"স্কোর, র‍্যাংকিং এবং ৩টি সুপারিশ দেখুন।",
-  calc_tag:"বিনামূল্যে টুল",calc_title:"আপনার বিজ়স্কোর™ পান — বিনামূল্যে, তাৎক্ষণিক",calc_sub:"৩ মিনিট। ৮টি সংখ্যা। তাৎক্ষণিক তথ্য।",
-  dot1:"১ · ব্যবসার তথ্য",dot2:"২ · আপনার সংখ্যা",dot3:"৩ · বিজ়স্কোর রিপোর্ট",
-  lbl_industry:"শিল্প / ব্যবসার ধরন",lbl_city:"শহর",lbl_stage:"ব্যবসার পর্যায়",lbl_employees:"কর্মীর সংখ্যা",
-  lbl_rev:"মাসিক আয় (₹)",lbl_rent:"মাসিক ভাড়া (₹)",lbl_staff:"মাসিক কর্মী খরচ (₹)",lbl_cogs:"মাসিক উপকরণ (₹)",lbl_profit:"মাসিক নিট লাভ (₹)",lbl_mkt:"মাসিক বিপণন খরচ (₹)",
-  btn_next:"পরবর্তী →",btn_back:"← পিছনে",btn_calc:"আমার বিজ়স্কোর গণনা করুন →",
-  score_lbl:"আপনার বিজ়স্কোর™",th_metric:"মেট্রিক",th_yours:"আপনার",th_median:"শিল্প মধ্যমান",th_status:"অবস্থা",
-  reco_head:"শীর্ষ ৩ পরামর্শ",btn_upgrade:"Pro-তে আপগ্রেড করুন — ₹৪৯৯/মাস",
-  btn_retake:"পুনরায় গণনা",btn_save:"অ্যাকাউন্টে সংরক্ষণ",btn_share:"📤 WhatsApp-এ শেয়ার করুন",
-  price_tag:"মূল্য",price_title:"বিনামূল্যে শুরু করুন।",plan_free_name:"সর্বদা বিনামূল্যে",plan_free_period:"/সবসময়",btn_free:"বিনামূল্যে বিজ়স্কোর পান",popular_tag:"সর্বাধিক জনপ্রিয়",
-  plan_pro_name:"BizMirror Pro",plan_pro_period:"/মাস",btn_pro:"Pro শুরু করুন — ₹৪৯৯/মাস",
-  testi_tag:"সাফল্যের গল্প",testi_title:"সত্যিকারের ব্যবসায়ী। সত্যিকারের ফলাফল।",
-  faq_tag:"সাধারণ প্রশ্ন",faq_title:"সাধারণ প্রশ্নাবলী",
-  final_title:"আজই আপনার বিনামূল্যে বিজ়স্কোর পান",final_sub:"৪,২০০+ ব্যবসায়ীর সাথে যোগ দিন।",final_cta1:"বিনামূল্যে বিজ়স্কোর পান →",final_cta2:"WhatsApp-এ চ্যাট করুন",
-  auth_title:"আপনার BizMirror অ্যাকাউন্ট",auth_sub:"আপনার বিজ়স্কোর ইতিহাস সংরক্ষণ করুন।",tab_login:"লগইন",tab_signup:"নিবন্ধন",
-  lbl_email:"ইমেইল ঠিকানা",lbl_pass:"পাসওয়ার্ড",lbl_fname:"প্রথম নাম",lbl_lname:"শেষ নাম",lbl_phone:"ফোন নম্বর",
-  btn_login:"আমার অ্যাকাউন্টে লগইন করুন",or_divider:"অথবা",btn_create_acc:"নতুন অ্যাকাউন্ট তৈরি করুন",
-  btn_signup:"আমার অ্যাকাউন্ট তৈরি করুন",btn_already:"ইতিমধ্যে অ্যাকাউন্ট আছে? লগইন করুন",
-  pay_title:"Pro-তে আপগ্রেড করুন",pay_sub:"একবার পেমেন্ট, পুরো মাস সক্রিয়।",pay_period:"/মাস · BizMirror Pro",
-  upi_copy:"UPI ID কপি করতে ট্যাপ করুন",btn_verify:"জমা দিন এবং Pro সক্রিয় করুন",
-  pay_success:"✅ পেমেন্ট জমা দেওয়া হয়েছে! ২ ঘন্টার মধ্যে Pro সক্রিয় হবে।",
-  acc_title:"আমার অ্যাকাউন্ট",acc_history:"বিজ়স্কোর ইতিহাস",acc_upgrade:"Pro-তে আপগ্রেড করুন",btn_logout:"লগআউট",
-},
-mr:{
-  nav_problem:"समस्या",nav_how:"हे कसे काम करते",nav_calc:"बिझस्कोर",nav_pricing:"किंमत",nav_faq:"प्रश्न",
-  nav_login:"लॉगिन",nav_cta:"मोफत बिझस्कोर मिळवा",
-  hero_badge:"भारतातील पहिले MSME बेंचमार्क नेटवर्क",
-  hero_title:"तुमचा व्यवसाय <em>जिंकत</em> आहे की फक्त टिकत आहे ते जाणून घ्या",
-  hero_sub:"6.3 कोटी भारतीय व्यावसायिक अंदाजावर अवलंबून असतात. BizMirror तुम्हाला त्वरित रिपोर्ट देतो.",
-  hero_cta1:"माझा मोफत बिझस्कोर मिळवा →",hero_cta2:"हे कसे काम करते पाहा",
-  prob_tag:"समस्या",prob_title:"व्यावसायिक अंधारात चालत आहेत",
-  how_tag:"हे कसे काम करते",how_title:"तीन पायऱ्यांमध्ये व्यवसायाची स्पष्टता",how_sub:"मोफत बिझस्कोरसाठी नोंदणी आवश्यक नाही.",
-  step1_h:"तुमचे आकडे टाका",step1_p:"8 आकडे — उत्पन्न, भाडे, कर्मचारी खर्च. 3 मिनिटे.",
-  step2_h:"त्वरित तुलना",step2_p:"आमचे इंजिन तुम्हाला तुमच्या उद्योग आणि शहराशी तुलना करते.",
-  step3_h:"तुमचा बिझस्कोर™ मिळवा",step3_p:"स्कोर, रँकिंग आणि 3 सुधारणा सूचना पाहा.",
-  calc_tag:"मोफत साधन",calc_title:"तुमचा बिझस्कोर™ मिळवा — मोफत, त्वरित",calc_sub:"3 मिनिटे. 8 आकडे. त्वरित माहिती.",
-  dot1:"1 · व्यवसाय माहिती",dot2:"2 · तुमचे आकडे",dot3:"3 · बिझस्कोर रिपोर्ट",
-  lbl_industry:"उद्योग / व्यवसायाचा प्रकार",lbl_city:"शहर",lbl_stage:"व्यवसायाचा टप्पा",lbl_employees:"कर्मचाऱ्यांची संख्या",
-  lbl_rev:"मासिक उत्पन्न (₹)",lbl_rent:"मासिक भाडे (₹)",lbl_staff:"मासिक कर्मचारी खर्च (₹)",lbl_cogs:"मासिक साहित्य (₹)",lbl_profit:"मासिक निव्वळ नफा (₹)",lbl_mkt:"मासिक मार्केटिंग खर्च (₹)",
-  btn_next:"पुढे →",btn_back:"← मागे",btn_calc:"माझा बिझस्कोर गणना करा →",
-  score_lbl:"तुमचा बिझस्कोर™",th_metric:"मेट्रिक",th_yours:"तुमचा",th_median:"उद्योग मध्यमान",th_status:"स्थिती",
-  reco_head:"शीर्ष 3 शिफारसी",btn_upgrade:"Pro मध्ये अपग्रेड करा — ₹499/महिना",
-  btn_retake:"पुन्हा गणना करा",btn_save:"खात्यात जतन करा",btn_share:"📤 WhatsApp वर शेअर करा",
-  price_tag:"किंमत",price_title:"मोफत सुरुवात करा.",plan_free_name:"कायम मोफत",plan_free_period:"/नेहमी",btn_free:"मोफत बिझस्कोर मिळवा",popular_tag:"सर्वाधिक लोकप्रिय",
-  plan_pro_name:"BizMirror Pro",plan_pro_period:"/महिना",btn_pro:"Pro सुरू करा — ₹499/महिना",
-  testi_tag:"यशाच्या कथा",testi_title:"खरे व्यावसायिक. खरे निकाल.",faq_tag:"वारंवार विचारले जाणारे प्रश्न",faq_title:"सामान्य प्रश्न",
-  final_title:"आजच तुमचा मोफत बिझस्कोर मिळवा",final_sub:"4,200+ व्यावसायिकांसह सामील व्हा.",final_cta1:"मोफत बिझस्कोर मिळवा →",final_cta2:"WhatsApp वर चॅट करा",
-  auth_title:"तुमचे BizMirror खाते",auth_sub:"तुमचा बिझस्कोर इतिहास जतन करा.",tab_login:"लॉगिन",tab_signup:"नोंदणी",
-  lbl_email:"ईमेल पत्ता",lbl_pass:"पासवर्ड",lbl_fname:"पहिले नाव",lbl_lname:"आडनाव",lbl_phone:"फोन नंबर",
-  btn_login:"माझ्या खात्यात लॉगिन करा",or_divider:"किंवा",btn_create_acc:"नवीन खाते तयार करा",
-  btn_signup:"माझे खाते तयार करा",btn_already:"आधीच खाते आहे? लॉगिन करा",
-  pay_title:"Pro मध्ये अपग्रेड करा",pay_sub:"एकदा पेमेंट, पूर्ण महिना सक्रिय.",pay_period:"/महिना · BizMirror Pro",
-  upi_copy:"UPI ID कॉपी करण्यासाठी टॅप करा",btn_verify:"सबमिट करा आणि Pro सक्रिय करा",
-  pay_success:"✅ पेमेंट सबमिट झाले! 2 तासांत Pro सक्रिय होईल.",
-  acc_title:"माझे खाते",acc_history:"बिझस्कोर इतिहास",acc_upgrade:"Pro मध्ये अपग्रेड करा",btn_logout:"लॉगआउट",
-},
-te:{
-  nav_problem:"సమస్య",nav_how:"ఇది ఎలా పనిచేస్తుంది",nav_calc:"బిజ్‌స్కోర్",nav_pricing:"ధర",nav_faq:"ప్రశ్నలు",
-  nav_login:"లాగిన్",nav_cta:"ఉచిత బిజ్‌స్కోర్ పొందండి",
-  hero_badge:"భారతదేశంలో మొదటి MSME బెంచ్‌మార్క్ నెట్‌వర్క్",
-  hero_title:"మీ వ్యాపారం <em>గెలుస్తుందో</em> లేదా కేవలం బతుకుతుందో తెలుసుకోండి",
-  hero_sub:"6.3 కోట్ల భారతీయ వ్యాపారులు అంచనాపై నడుస్తున్నారు. BizMirror మీకు తక్షణ నివేదిక అందిస్తుంది.",
-  hero_cta1:"నా ఉచిత బిజ్‌స్కోర్ పొందండి →",hero_cta2:"ఇది ఎలా పనిచేస్తుందో చూడండి",
-  prob_tag:"సమస్య",prob_title:"వ్యాపారులు పూర్తిగా అంధులుగా నడుస్తున్నారు",
-  how_tag:"ఇది ఎలా పనిచేస్తుంది",how_title:"మూడు దశల్లో వ్యాపార స్పష్టత",how_sub:"ఉచిత బిజ్‌స్కోర్‌కు నమోదు అవసరం లేదు.",
-  step1_h:"మీ వివరాలు నమోదు చేయండి",step1_p:"8 సంఖ్యలు — ఆదాయం, అద్దె, సిబ్బంది. 3 నిమిషాలు.",
-  step2_h:"తక్షణ పోలిక",step2_p:"మా వ్యవస్థ మీ పరిశ్రమ మరియు నగరంతో పోలుస్తుంది.",
-  step3_h:"మీ బిజ్‌స్కోర్™ పొందండి",step3_p:"స్కోర్, ర్యాంకింగ్ మరియు 3 సిఫార్సులు చూడండి.",
-  calc_tag:"ఉచిత సాధనం",calc_title:"మీ బిజ్‌స్కోర్™ పొందండి — ఉచిత, తక్షణం",calc_sub:"3 నిమిషాలు. 8 సంఖ్యలు. తక్షణ సమాచారం.",
-  dot1:"1 · వ్యాపార సమాచారం",dot2:"2 · మీ సంఖ్యలు",dot3:"3 · బిజ్‌స్కోర్ నివేదిక",
-  lbl_industry:"పరిశ్రమ / వ్యాపార రకం",lbl_city:"నగరం",lbl_stage:"వ్యాపార దశ",lbl_employees:"ఉద్యోగుల సంఖ్య",
-  lbl_rev:"నెలవారీ ఆదాయం (₹)",lbl_rent:"నెలవారీ అద్దె (₹)",lbl_staff:"నెలవారీ సిబ్బంది ఖర్చు (₹)",lbl_cogs:"నెలవారీ సామగ్రి (₹)",lbl_profit:"నెలవారీ నికర లాభం (₹)",lbl_mkt:"నెలవారీ మార్కెటింగ్ ఖర్చు (₹)",
-  btn_next:"తదుపరి →",btn_back:"← వెనక్కి",btn_calc:"నా బిజ్‌స్కోర్ లెక్కించండి →",
-  score_lbl:"మీ బిజ్‌స్కోర్™",th_metric:"మెట్రిక్",th_yours:"మీది",th_median:"పరిశ్రమ మాధ్యమం",th_status:"స్థితి",
-  reco_head:"అగ్ర 3 సిఫార్సులు",btn_upgrade:"Proకి అప్‌గ్రేడ్ చేయండి — ₹499/నెల",
-  btn_retake:"మళ్లీ లెక్కించండి",btn_save:"ఖాతాలో సేవ్ చేయండి",btn_share:"📤 WhatsApp లో షేర్ చేయండి",
-  price_tag:"ధర",price_title:"ఉచితంగా ప్రారంభించండి.",plan_free_name:"ఎల్లప్పుడూ ఉచితం",plan_free_period:"/ఎల్లప్పుడూ",btn_free:"ఉచిత బిజ్‌స్కోర్ పొందండి",popular_tag:"అత్యంత జనప్రియం",
-  plan_pro_name:"BizMirror Pro",plan_pro_period:"/నెల",btn_pro:"Pro ప్రారంభించండి — ₹499/నెల",
-  testi_tag:"విజయ కథలు",testi_title:"నిజమైన వ్యాపారులు. నిజమైన ఫలితాలు.",faq_tag:"తరచుగా అడిగే ప్రశ్నలు",faq_title:"సాధారణ ప్రశ్నలు",
-  final_title:"ఈరోజే మీ ఉచిత బిజ్‌స్కోర్ పొందండి",final_sub:"4,200+ వ్యాపారులతో చేరండి.",final_cta1:"ఉచిత బిజ్‌స్కోర్ పొందండి →",final_cta2:"WhatsApp లో చాట్ చేయండి",
-  auth_title:"మీ BizMirror ఖాతా",auth_sub:"మీ బిజ్‌స్కోర్ చరిత్రను సేవ్ చేయండి.",tab_login:"లాగిన్",tab_signup:"నమోదు",
-  lbl_email:"ఇమెయిల్ చిరునామా",lbl_pass:"పాస్‌వర్డ్",lbl_fname:"మొదటి పేరు",lbl_lname:"చివరి పేరు",lbl_phone:"ఫోన్ నంబర్",
-  btn_login:"నా ఖాతాలో లాగిన్ చేయండి",or_divider:"లేదా",btn_create_acc:"కొత్త ఖాతా సృష్టించండి",
-  btn_signup:"నా ఖాతా సృష్టించండి",btn_already:"ఇప్పటికే ఖాతా ఉందా? లాగిన్ చేయండి",
-  pay_title:"Proకి అప్‌గ్రేడ్ చేయండి",pay_sub:"ఒకసారి చెల్లింపు, పూర్తి నెల యాక్టివ్.",pay_period:"/నెల · BizMirror Pro",
-  upi_copy:"UPI ID కాపీ చేయడానికి ట్యాప్ చేయండి",btn_verify:"సమర్పించండి మరియు Pro యాక్టివేట్ చేయండి",
-  pay_success:"✅ చెల్లింపు సమర్పించబడింది! 2 గంటల్లో Pro యాక్టివేట్ అవుతుంది.",
-  acc_title:"నా ఖాతా",acc_history:"బిజ్‌స్కోర్ చరిత్ర",acc_upgrade:"Proకి అప్‌గ్రేడ్ చేయండి",btn_logout:"లాగ్‌అవుట్",
-},
-ta:{
-  nav_problem:"சிக்கல்",nav_how:"எப்படி செயல்படுகிறது",nav_calc:"பிஸ்ஸ்கோர்",nav_pricing:"விலை",nav_faq:"கேள்விகள்",
-  nav_login:"உள்நுழைய",nav_cta:"இலவச பிஸ்ஸ்கோர் பெறுக",
-  hero_badge:"இந்தியாவின் முதல் MSME பெஞ்ச்மார்க் நெட்வொர்க்",
-  hero_title:"உங்கள் வணிகம் <em>வெற்றி</em> பெறுகிறதா அல்லது வெறும் தொடர்கிறதா என்று அறியுங்கள்",
-  hero_sub:"6.3 கோடி இந்திய வணிகர்கள் கணக்கீட்டின் மீது நம்பியிருக்கின்றனர். BizMirror உடனடி அறிக்கை வழங்குகிறது.",
-  hero_cta1:"என் இலவச பிஸ்ஸ்கோர் பெறுக →",hero_cta2:"எப்படி செயல்படுகிறது பாருங்கள்",
-  prob_tag:"சிக்கல்",prob_title:"வணிகர்கள் கண்ணை மூடிக்கொண்டு நடக்கின்றனர்",
-  how_tag:"எப்படி செயல்படுகிறது",how_title:"மூன்று படிகளில் வணிக தெளிவு",how_sub:"இலவச பிஸ்ஸ்கோருக்கு பதிவு தேவையில்லை.",
-  step1_h:"உங்கள் எண்களை உள்ளிடுக",step1_p:"8 எண்கள் — வருமானம், வாடகை, பணியாளர் செலவு. 3 நிமிடங்கள்.",
-  step2_h:"உடனடி ஒப்பீடு",step2_p:"எங்கள் அமைப்பு உங்களை உங்கள் தொழில் மற்றும் நகரத்துடன் ஒப்பிடுகிறது.",
-  step3_h:"உங்கள் பிஸ்ஸ்கோர்™ பெறுக",step3_p:"மதிப்பெண், தரவரிசை மற்றும் 3 பரிந்துரைகளை பாருங்கள்.",
-  calc_tag:"இலவச கருவி",calc_title:"உங்கள் பிஸ்ஸ்கோர்™ பெறுக — இலவசம், உடனடி",calc_sub:"3 நிமிடங்கள். 8 எண்கள். உடனடி தகவல்.",
-  dot1:"1 · வணிக தகவல்",dot2:"2 · உங்கள் எண்கள்",dot3:"3 · பிஸ்ஸ்கோர் அறிக்கை",
-  lbl_industry:"தொழில் / வணிக வகை",lbl_city:"நகரம்",lbl_stage:"வணிக நிலை",lbl_employees:"பணியாளர்களின் எண்ணிக்கை",
-  lbl_rev:"மாதாந்திர வருமானம் (₹)",lbl_rent:"மாதாந்திர வாடகை (₹)",lbl_staff:"மாதாந்திர பணியாளர் செலவு (₹)",lbl_cogs:"மாதாந்திர பொருட்கள் (₹)",lbl_profit:"மாதாந்திர நிகர லாபம் (₹)",lbl_mkt:"மாதாந்திர சந்தைப்படுத்தல் செலவு (₹)",
-  btn_next:"அடுத்து →",btn_back:"← பின்னால்",btn_calc:"என் பிஸ்ஸ்கோர் கணக்கிடுக →",
-  score_lbl:"உங்கள் பிஸ்ஸ்கோர்™",th_metric:"அளவீடு",th_yours:"உங்களுடையது",th_median:"தொழில் சராசரி",th_status:"நிலை",
-  reco_head:"சிறந்த 3 பரிந்துரைகள்",btn_upgrade:"Pro-க்கு மேம்படுத்துக — ₹499/மாதம்",
-  btn_retake:"மீண்டும் கணக்கிடுக",btn_save:"கணக்கில் சேமிக்கவும்",btn_share:"📤 WhatsApp-ல் பகிரவும்",
-  price_tag:"விலை",price_title:"இலவசமாக தொடங்குங்கள்.",plan_free_name:"எப்போதும் இலவசம்",plan_free_period:"/எப்போதும்",btn_free:"இலவச பிஸ்ஸ்கோர் பெறுக",popular_tag:"மிகவும் பிரபலமானது",
-  plan_pro_name:"BizMirror Pro",plan_pro_period:"/மாதம்",btn_pro:"Pro தொடங்குக — ₹499/மாதம்",
-  testi_tag:"வெற்றிக் கதைகள்",testi_title:"உண்மையான வணிகர்கள். உண்மையான முடிவுகள்.",faq_tag:"அடிக்கடி கேட்கப்படும் கேள்விகள்",faq_title:"பொதுவான கேள்விகள்",
-  final_title:"இன்றே உங்கள் இலவச பிஸ்ஸ்கோர் பெறுங்கள்",final_sub:"4,200+ வணிகர்களுடன் சேருங்கள்.",final_cta1:"இலவச பிஸ்ஸ்கோர் பெறுக →",final_cta2:"WhatsApp-ல் அரட்டை அடிக்கவும்",
-  auth_title:"உங்கள் BizMirror கணக்கு",auth_sub:"உங்கள் பிஸ்ஸ்கோர் வரலாற்றை சேமிக்கவும்.",tab_login:"உள்நுழைய",tab_signup:"பதிவு செய்க",
-  lbl_email:"மின்னஞ்சல் முகவரி",lbl_pass:"கடவுச்சொல்",lbl_fname:"முதல் பெயர்",lbl_lname:"கடைசி பெயர்",lbl_phone:"தொலைபேசி எண்",
-  btn_login:"என் கணக்கில் உள்நுழைக",or_divider:"அல்லது",btn_create_acc:"புதிய கணக்கு உருவாக்குக",
-  btn_signup:"என் கணக்கு உருவாக்குக",btn_already:"ஏற்கனவே கணக்கு இருக்கிறதா? உள்நுழைக",
-  pay_title:"Pro-க்கு மேம்படுத்துக",pay_sub:"ஒருமுறை கட்டணம், முழு மாதம் செயலில்.",pay_period:"/மாதம் · BizMirror Pro",
-  upi_copy:"UPI ID நகலெடுக்க தட்டவும்",btn_verify:"சமர்ப்பிக்கவும் மற்றும் Pro செயல்படுத்தவும்",
-  pay_success:"✅ கட்டணம் சமர்ப்பிக்கப்பட்டது! 2 மணி நேரத்தில் Pro செயல்படும்.",
-  acc_title:"என் கணக்கு",acc_history:"பிஸ்ஸ்கோர் வரலாறு",acc_upgrade:"Pro-க்கு மேம்படுத்துக",btn_logout:"வெளியேறு",
-}
-};
-
+const LANG={en:{nav_problem:"Problem",nav_how:"How It Works",nav_calc:"BizScore",nav_pricing:"Pricing",nav_faq:"FAQ",nav_login:"Login",nav_cta:"Get Free BizScore",hero_badge:"India's First MSME Benchmark Network",hero_title:"Know if your business is <em>winning</em> or just surviving",hero_sub:"63 million Indian business owners run on gut feel. BizMirror gives you an instant benchmark report — comparing your margins, rent, and staff costs to similar businesses in your city.",hero_cta1:"Get My Free BizScore →",hero_cta2:"See How It Works",prob_tag:"The Problem",prob_title:"Business owners are flying completely blind",prob_sub:"Every day, crores of decisions are made with zero data. Is my rent too high? Are my margins normal? Am I overstaffed? No one knows — until now.",pc1_h:"Overpaying on Rent",pc1_p:"72% of MSME owners don't know their rent-to-revenue ratio or whether it's normal for their city.",pc2_h:"Wrong Staffing Costs",pc2_p:"Most owners staff based on feel — leading to overstaffing or poor service.",pc3_h:"Unknown Profit Leak",pc3_p:"Profit leaks silently in COGS, shrinkage, and waste — owners only notice when it's too late.",pc4_h:"No Peer Comparison",pc4_p:"There's no platform where a Pune owner can compare themselves to similar Pune businesses. Until now.",how_tag:"How It Works",how_title:"Three steps to business clarity",how_sub:"No sign-up required for your free BizScore.",step1_h:"Enter Your Metrics",step1_p:"8 numbers about your business — revenue, rent, staff, margins. 3 minutes.",step2_h:"Instant Benchmark",step2_p:"Our engine compares you to verified MSME data for your industry and city.",step3_h:"Get Your BizScore™",step3_p:"See your score, where you rank, and 3 specific recommendations to improve.",feat_tag:"Features",feat_title:"Everything a business owner needs",f1_h:"BizScore™ Report",f1_p:"A single 0–100 score reflecting your business health vs city peers.",f2_h:"City-Level Benchmarks",f2_p:"Rent in Mumbai ≠ Jaipur. Our benchmarks adjust for your exact city tier.",f3_h:"Metric Breakdown",f3_p:"See each ratio — margin, rent, COGS, staff — vs industry median.",f4_h:"Actionable Recommendations",f4_p:"3 specific, ₹-denominated improvements for your numbers.",f5_h:"100% Anonymous",f5_p:"Nothing is stored. Your data never leaves your browser.",f6_h:"Monthly Tracking",f6_p:"Pro members can save and track BizScore month-over-month.",f7_h:"CA Partner Network",f7_p:"Share your report with your CA for professional interpretation.",f8_h:"40+ Industries",f8_p:"Restaurants, salons, retail, manufacturing — all covered.",calc_tag:"Free Tool",calc_title:"Get Your BizScore™ — Free, Instant, Anonymous",calc_sub:"3 minutes. 8 numbers. Instant intelligence.",dot1:"1 · Business Info",dot2:"2 · Your Numbers",dot3:"3 · BizScore Report",lbl_industry:"Industry / Business Type",lbl_city:"City",lbl_stage:"Business Stage",lbl_employees:"Number of Employees",lbl_rev:"Monthly Revenue (₹)",lbl_rent:"Monthly Rent (₹)",lbl_staff:"Monthly Staff Cost (₹)",lbl_cogs:"Monthly Material / COGS (₹)",lbl_profit:"Monthly Net Profit (₹)",lbl_mkt:"Monthly Marketing Spend (₹)",note_rev:"Total sales / income per month",note_rent:"Shop / office rent",note_staff:"Total salaries + wages",note_cogs:"Raw material / inventory cost",note_profit:"After all expenses",note_mkt:"Ads, pamphlets, social media",btn_next:"Next →",btn_back:"← Back",btn_calc:"Calculate My BizScore →",score_lbl:"Your BizScore™",th_metric:"Metric",th_yours:"Yours",th_median:"Industry Median",th_status:"Status",reco_head:"Top 3 Recommendations",premium_notice_p:"🔒 <strong>Pro Members</strong> get full city-percentile ranking, all 8 metrics, historical tracking, and CA-ready PDF export.",btn_upgrade:"Upgrade to Pro — ₹499/month",btn_retake:"Recalculate",btn_save:"Save to Account",btn_share:"📤 Share on WhatsApp",price_tag:"Pricing",price_title:"Start free. Go deeper when you're ready.",price_sub:"BizMirror is free forever for your core BizScore.",plan_free_name:"Free Forever",plan_free_period:"/always",plan_free_desc:"Perfect to understand your baseline performance.",free_f1:"BizScore™ (0–100 score)",free_f2:"5-metric benchmark report",free_f3:"Top 3 recommendations",free_f4:"Industry + City comparison",free_f5:"Historical score tracking",free_f6:"Full 8-metric breakdown",free_f7:"City percentile ranking",free_f8:"CA-ready PDF export",btn_free:"Get Free BizScore",popular_tag:"Most Popular",plan_pro_name:"BizMirror Pro",plan_pro_period:"/month",plan_pro_desc:"For owners serious about data-driven growth.",pro_f1:"Everything in Free",pro_f2:"Historical score tracking",pro_f3:"Full 8-metric breakdown",pro_f4:"City percentile ranking",pro_f5:"CA-ready PDF export",pro_f6:"Priority WhatsApp support",pro_f7:"Seasonal benchmark alerts",pro_f8:"Competitor gap analysis",btn_pro:"Start Pro — ₹499/month",testi_tag:"Success Stories",testi_title:"Real business owners. Real results.",testi1_text:'"My rent was 28% of revenue and I had no idea. BizMirror showed the industry median is 14%. I renegotiated and saved ₹1.2 lakh a year."',testi2_text:'"I thought my salon was doing okay. BizScore showed my staff cost ratio was 45% vs industry 28%. I restructured shifts and profit jumped 60% in 3 months."',testi3_text:'"As a CA, I recommend BizMirror to all my clients before any financial review. It\'s a game-changer."',faq_tag:"FAQ",faq_title:"Common questions",faq1_q:"Is my data stored anywhere?",faq1_a:"No. BizMirror is 100% client-side. Your numbers are processed in your browser and never sent to any server.",faq2_q:"Where does the benchmark data come from?",faq2_a:"From MSME Ministry reports, RBI sector surveys, NSSO Enterprise Surveys, and public filing data — updated annually.",faq3_q:"How is the BizScore™ calculated?",faq3_a:"Weighted composite: Net Margin (35%), Rent (22%), Staff (20%), COGS (18%), Marketing (5%). Each scored vs industry benchmark.",faq4_q:"How do I pay for the Pro plan?",faq4_a:"Pay via PhonePe, Google Pay, or any UPI app. Send screenshot on WhatsApp — Pro activated within 2 hours.",faq5_q:"Can I use this if I'm not from India?",faq5_a:"Currently optimised for Indian MSMEs. Global benchmarking for SE Asia and GCC is on our roadmap.",final_title:"Start with your free BizScore today",final_sub:"Join 4,200+ business owners who make decisions with data, not guesswork.",final_cta1:"Get Free BizScore →",final_cta2:"Chat on WhatsApp",footer_desc:"India's first anonymous MSME benchmark network.",footer_product:"Product",footer_bizscore:"Free BizScore",footer_pro:"BizMirror Pro",footer_feat:"Features",footer_signup:"Create Account",footer_company:"Company",footer_about:"About Us",footer_blog:"Blog",footer_ca:"For CAs",footer_contact:"Contact",footer_legal:"Legal",footer_privacy:"Privacy Policy",footer_terms:"Terms of Service",footer_refund:"Refund Policy",footer_copy:"© 2025 BizMirror. All rights reserved. Made in India 🇮🇳",auth_title:"Your BizMirror Account",auth_sub:"Save your BizScore history and track progress month-over-month.",tab_login:"Login",tab_signup:"Sign Up",lbl_email:"Email Address",lbl_pass:"Password",lbl_fname:"First Name",lbl_lname:"Last Name",lbl_phone:"Phone Number",btn_login:"Login to My Account",or_divider:"or",btn_create_acc:"Create New Account",btn_signup:"Create My Account",btn_already:"Already have an account? Login",pay_title:"Upgrade to Pro",pay_sub:"Pay once, active for the full month. Cancel anytime.",pay_period:"/month · BizMirror Pro",qr_text:"Scan with any UPI app\nPhonePe / GPay / Paytm",upi_copy:"Tap to copy UPI ID",pay_step1:"Step 1:",pay_step1_txt:"Open PhonePe / Google Pay / Paytm",pay_step2:"Step 2:",pay_step2_txt:"Pay ₹499 to UPI ID above",pay_step3:"Step 3:",pay_step3_txt:"Enter transaction ID below + your email",pay_step4:"Step 4:",pay_step4_txt:"Pro access activated within 2 hours ✅",btn_verify:"Submit & Activate Pro",pay_success:"✅ Payment submitted! Pro account activates within 2 hours. Confirmation on WhatsApp.",pay_note:"Questions? WhatsApp us:",acc_title:"My Account",acc_history:"BizScore History",acc_upgrade:"Upgrade to Pro",btn_logout:"Logout"},hi:{nav_problem:"समस्या",nav_how:"यह कैसे काम करता है",nav_calc:"बिज़स्कोर",nav_pricing:"मूल्य",nav_faq:"सवाल",nav_login:"लॉगिन",nav_cta:"मुफ्त बिज़स्कोर पाएं",hero_badge:"भारत का पहला MSME बेंचमार्क नेटवर्क",hero_title:"जानें क्या आपका व्यापार <em>जीत</em> रहा है या बस चल रहा है",hero_sub:"6.3 करोड़ भारतीय व्यापारी बिना डेटा के काम करते हैं। BizMirror आपको तुरंत रिपोर्ट देता है।",hero_cta1:"मेरा मुफ्त बिज़स्कोर पाएं →",hero_cta2:"कैसे काम करता है देखें",prob_tag:"समस्या",prob_title:"व्यापारी बिल्कुल अंधे होकर चलते हैं",prob_sub:"हर दिन करोड़ों फैसले बिना किसी डेटा के होते हैं।",pc1_h:"किराये पर ज़्यादा खर्च",pc1_p:"72% MSME मालिकों को नहीं पता कि उनका किराया आय का कितना प्रतिशत है।",pc2_h:"गलत स्टाफ खर्च",pc2_p:"अधिकतर मालिक अनुभव से स्टाफ रखते हैं, डेटा से नहीं।",pc3_h:"अज्ञात मुनाफे की हानि",pc3_p:"मुनाफा चुपचाप लागत और बर्बादी में जाता है।",pc4_h:"कोई तुलना नहीं",pc4_p:"पुणे का मालिक पुणे के समान व्यापारों से तुलना नहीं कर सकता था — अब तक।",how_tag:"यह कैसे काम करता है",how_title:"तीन कदमों में व्यापार की स्पष्टता",how_sub:"मुफ्त बिज़स्कोर के लिए कोई रजिस्ट्रेशन नहीं।",step1_h:"अपने आंकड़े दर्ज करें",step1_p:"आय, किराया, स्टाफ खर्च — 3 मिनट में।",step2_h:"तुरंत बेंचमार्क",step2_p:"हमारा इंजन आपको आपके उद्योग और शहर के डेटा से तुलना करता है।",step3_h:"अपना बिज़स्कोर™ पाएं",step3_p:"अपना स्कोर, रैंकिंग और 3 सुधार सुझाव देखें।",feat_tag:"विशेषताएं",feat_title:"हर व्यापारी को चाहिए यह सब",calc_tag:"मुफ्त टूल",calc_title:"अपना बिज़स्कोर™ पाएं — मुफ्त, तुरंत, गुप्त",calc_sub:"3 मिनट। 8 आंकड़े। तुरंत जानकारी।",dot1:"1 · व्यापार जानकारी",dot2:"2 · आपके आंकड़े",dot3:"3 · बिज़स्कोर रिपोर्ट",lbl_industry:"उद्योग / व्यापार का प्रकार",lbl_city:"शहर",lbl_stage:"व्यापार का चरण",lbl_employees:"कर्मचारियों की संख्या",lbl_rev:"मासिक आय (₹)",lbl_rent:"मासिक किराया (₹)",lbl_staff:"मासिक स्टाफ खर्च (₹)",lbl_cogs:"मासिक सामग्री / COGS (₹)",lbl_profit:"मासिक शुद्ध लाभ (₹)",lbl_mkt:"मासिक मार्केटिंग खर्च (₹)",note_rev:"कुल बिक्री / आय प्रति माह",note_rent:"दुकान / कार्यालय का किराया",note_staff:"कुल वेतन",note_cogs:"कच्चा माल / इन्वेंटरी लागत",note_profit:"सभी खर्चों के बाद",note_mkt:"विज्ञापन, पम्फलेट, सोशल मीडिया",btn_next:"अगला →",btn_back:"← वापस",btn_calc:"मेरा बिज़स्कोर गणना करें →",score_lbl:"आपका बिज़स्कोर™",th_metric:"मेट्रिक",th_yours:"आपका",th_median:"उद्योग औसत",th_status:"स्थिति",reco_head:"शीर्ष 3 सुझाव",premium_notice_p:"🔒 <strong>Pro सदस्य</strong> को पूरी सिटी रैंकिंग, 8 मेट्रिक्स और CA रिपोर्ट मिलती है।",btn_upgrade:"Pro में अपग्रेड करें — ₹499/माह",btn_retake:"फिर से गणना करें",btn_save:"खाते में सहेजें",btn_share:"📤 WhatsApp पर शेयर करें",price_tag:"मूल्य",price_title:"मुफ्त से शुरू करें।",price_sub:"BizMirror का मूल बिज़स्कोर हमेशा के लिए मुफ्त है।",plan_free_name:"हमेशा मुफ्त",plan_free_period:"/हमेशा",plan_free_desc:"अपनी बेसलाइन परफॉर्मेंस समझने के लिए।",btn_free:"मुफ्त बिज़स्कोर पाएं",popular_tag:"सबसे लोकप्रिय",plan_pro_name:"BizMirror Pro",plan_pro_period:"/माह",plan_pro_desc:"गंभीर व्यापारियों के लिए।",btn_pro:"Pro शुरू करें — ₹499/माह",testi_tag:"सफलता की कहानियां",testi_title:"असली व्यापारी। असली नतीजे।",faq_tag:"अक्सर पूछे जाने वाले सवाल",faq_title:"सामान्य प्रश्न",final_title:"आज ही अपना मुफ्त बिज़स्कोर पाएं",final_sub:"4,200+ व्यापारियों से जुड़ें।",final_cta1:"मुफ्त बिज़स्कोर पाएं →",final_cta2:"WhatsApp पर चैट करें",auth_title:"आपका BizMirror खाता",auth_sub:"अपना बिज़स्कोर इतिहास सहेजें।",tab_login:"लॉगिन",tab_signup:"रजिस्टर",lbl_email:"ईमेल पता",lbl_pass:"पासवर्ड",lbl_fname:"पहला नाम",lbl_lname:"अंतिम नाम",lbl_phone:"फोन नंबर",btn_login:"मेरे खाते में लॉगिन करें",or_divider:"या",btn_create_acc:"नया खाता बनाएं",btn_signup:"मेरा खाता बनाएं",btn_already:"पहले से खाता है? लॉगिन करें",pay_title:"Pro में अपग्रेड करें",pay_sub:"एक बार भुगतान, पूरे महीने एक्टिव।",pay_period:"/माह · BizMirror Pro",qr_text:"किसी भी UPI ऐप से स्कैन करें",upi_copy:"UPI ID कॉपी करने के लिए टैप करें",pay_step1:"चरण 1:",pay_step1_txt:"PhonePe / Google Pay / Paytm खोलें",pay_step2:"चरण 2:",pay_step2_txt:"ऊपर दिए UPI ID पर ₹499 भेजें",pay_step3:"चरण 3:",pay_step3_txt:"नीचे transaction ID और ईमेल डालें",pay_step4:"चरण 4:",pay_step4_txt:"2 घंटे में Pro एक्सेस मिलेगा ✅",btn_verify:"जमा करें और Pro एक्टिव करें",pay_success:"✅ भुगतान जमा किया गया! 2 घंटे में Pro खाता एक्टिव होगा।",acc_title:"मेरा खाता",acc_history:"बिज़स्कोर इतिहास",acc_upgrade:"Pro में अपग्रेड करें",btn_logout:"लॉगआउट"}};
 let currentLang='en';
-function setLang(lang){
-  currentLang=lang;
-  document.querySelectorAll('[data-t]').forEach(el=>{
-    const key=el.getAttribute('data-t');
-    const t=LANG[lang];
-    if(t&&t[key]!==undefined){
-      if(el.tagName==='INPUT'||el.tagName==='SELECT') return;
-      el.innerHTML=t[key];
-    }
-  });
-  localStorage.setItem('bm_lang',lang);
-}
-function T(key){return (LANG[currentLang]&&LANG[currentLang][key])||LANG.en[key]||key;}
-
-// ══════════════════════════════════
-// NAV
-// ══════════════════════════════════
-window.addEventListener('scroll',()=>{
-  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>40);
-});
+function setLang(lang){currentLang=lang;document.querySelectorAll('[data-t]').forEach(el=>{const key=el.getAttribute('data-t');const t=LANG[lang]||LANG.en;if(t&&t[key]!==undefined){if(el.tagName==='INPUT'||el.tagName==='SELECT')return;el.innerHTML=t[key];}});localStorage.setItem('bm_lang',lang);}
+function T(key){return(LANG[currentLang]&&LANG[currentLang][key])||LANG.en[key]||key;}
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>40);});
 function toggleMenu(){document.getElementById('mobile-menu').classList.toggle('open');}
 function closeMenu(){document.getElementById('mobile-menu').classList.remove('open');}
 function scrollToCalc(){document.getElementById('calculator').scrollIntoView({behavior:'smooth'});}
-
-// ══════════════════════════════════
-// COUNTER ANIMATION
-// ══════════════════════════════════
-function animateCounters(){
-  document.querySelectorAll('.counter').forEach(el=>{
-    const target=+el.getAttribute('data-target');
-    let cur=0;const step=target/60;
-    const t=setInterval(()=>{
-      cur=Math.min(cur+step,target);
-      el.textContent=Math.floor(cur).toLocaleString('en-IN')+(target>=100?'+':'');
-      if(cur>=target)clearInterval(t);
-    },30);
-  });
-}
+function animateCounters(){document.querySelectorAll('.counter').forEach(el=>{const target=+el.getAttribute('data-target');let cur=0;const step=target/60;const t=setInterval(()=>{cur=Math.min(cur+step,target);el.textContent=Math.floor(cur).toLocaleString('en-IN')+(target>=100?'+':'');if(cur>=target)clearInterval(t);},30);});}
 const trustObs=new IntersectionObserver(e=>{if(e[0].isIntersecting){animateCounters();trustObs.disconnect();}},{threshold:.5});
 trustObs.observe(document.getElementById('trust'));
-
-// ══════════════════════════════════
-// FADE IN
-// ══════════════════════════════════
 const fadeObs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:.15});
 document.querySelectorAll('.fade-in').forEach(el=>fadeObs.observe(el));
-
-// ══════════════════════════════════
-// FAQ
-// ══════════════════════════════════
-function toggleFaq(el){
-  const item=el.parentElement;
-  document.querySelectorAll('.faq-item').forEach(i=>{if(i!==item)i.classList.remove('open');});
-  item.classList.toggle('open');
-}
-
-// ══════════════════════════════════
-// MODALS
-// ══════════════════════════════════
+function toggleFaq(el){const item=el.parentElement;document.querySelectorAll('.faq-item').forEach(i=>{if(i!==item)i.classList.remove('open');});item.classList.toggle('open');}
 function openModal(id){document.getElementById(id).classList.add('open');}
 function closeModal(id){document.getElementById(id).classList.remove('open');}
 document.querySelectorAll('.modal-overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('open');}));
-
-// ══════════════════════════════════
-// AUTH SYSTEM (localStorage)
-// ══════════════════════════════════
 function getUsers(){return JSON.parse(localStorage.getItem('bm_users')||'{}');}
 function saveUsers(u){localStorage.setItem('bm_users',JSON.stringify(u));}
 function getSession(){return JSON.parse(localStorage.getItem('bm_session')||'null');}
 function setSession(s){localStorage.setItem('bm_session',JSON.stringify(s));}
 function clearSession(){localStorage.removeItem('bm_session');}
-
-function openAuth(tab){
-  if(getSession()){openAccountModal();return;}
-  openModal('auth-modal');
-  switchTab(tab||'login');
-}
-function switchTab(t){
-  document.getElementById('tab-login').classList.toggle('active',t==='login');
-  document.getElementById('tab-signup').classList.toggle('active',t==='signup');
-  document.getElementById('form-login').style.display=t==='login'?'flex':'none';
-  document.getElementById('form-signup').style.display=t==='signup'?'flex':'none';
-}
-function doLogin(){
-  const email=document.getElementById('login-email').value.trim();
-  const pass=document.getElementById('login-pass').value;
-  const err=document.getElementById('login-err');
-  if(!email||!pass){showErr(err,'Please fill in all fields.');return;}
-  const users=getUsers();
-  if(!users[email]){showErr(err,'No account found. Please sign up.');return;}
-  if(users[email].password!==btoa(pass)){showErr(err,'Incorrect password.');return;}
-  setSession({email,name:users[email].name,plan:users[email].plan||'free'});
-  closeModal('auth-modal');
-  updateNavForUser();
-  showToast('Welcome back, '+users[email].name.split(' ')[0]+'! 👋');
-}
-function doSignup(){
-  const fname=document.getElementById('su-fname').value.trim();
-  const lname=document.getElementById('su-lname').value.trim();
-  const email=document.getElementById('su-email').value.trim();
-  const phone=document.getElementById('su-phone').value.trim();
-  const pass=document.getElementById('su-pass').value;
-  const err=document.getElementById('su-err');
-  if(!fname||!email||!pass){showErr(err,'Please fill in all required fields.');return;}
-  if(pass.length<6){showErr(err,'Password must be at least 6 characters.');return;}
-  if(!/\S+@\S+\.\S+/.test(email)){showErr(err,'Please enter a valid email address.');return;}
-  const users=getUsers();
-  if(users[email]){showErr(err,'An account with this email already exists.');return;}
-  const name=fname+' '+lname;
-  users[email]={name,phone,password:btoa(pass),plan:'free',scores:[],createdAt:new Date().toISOString()};
-  saveUsers(users);
-  setSession({email,name,plan:'free'});
-  closeModal('auth-modal');
-  updateNavForUser();
-  showToast('Account created! Welcome, '+fname+'! 🎉');
-}
-function doLogout(){
-  clearSession();
-  closeModal('account-modal');
-  updateNavForUser();
-  showToast('Logged out successfully.');
-}
-function updateNavForUser(){
-  const s=getSession();
-  const btn=document.querySelector('.btn-nav-login');
-  if(s){
-    btn.textContent='My Account ('+s.name.split(' ')[0]+')';
-    btn.onclick=()=>openAccountModal();
-  }else{
-    btn.textContent=T('nav_login');
-    btn.onclick=()=>openAuth('login');
-  }
-}
-function openAccountModal(){
-  const s=getSession();if(!s)return;
-  const users=getUsers();
-  const user=users[s.email];
-  const hdr=document.getElementById('acc-header');
-  hdr.innerHTML=`<div class="account-avatar">${s.name[0].toUpperCase()}</div>
-  <div><h4>${s.name}</h4><p>${s.email}</p>
-  <span class="plan-badge ${s.plan==='pro'?'pro':'free'}">${s.plan==='pro'?'Pro Member':'Free Plan'}</span></div>`;
-  const hist=document.getElementById('acc-history-list');
-  const scores=user&&user.scores||[];
-  if(scores.length===0){
-    hist.innerHTML=`<div class="no-history">No scores saved yet. Run your BizScore calculator and click "Save to Account".</div>`;
-  }else{
-    hist.innerHTML=scores.slice().reverse().map(sc=>`
-      <div class="history-item">
-        <div><div style="font-weight:600;font-size:.9rem">${sc.industry} · ${sc.city}</div><div class="date">${new Date(sc.date).toLocaleDateString('en-IN')}</div></div>
-        <div class="score">${sc.score}/100</div>
-      </div>`).join('');
-  }
-  const upgradeBtn=document.getElementById('acc-upgrade-btn');
-  if(s.plan==='pro'){upgradeBtn.style.display='none';}
-  else{upgradeBtn.style.display='block';}
-  openModal('account-modal');
-}
+function openAuth(tab){if(getSession()){openAccountModal();return;}openModal('auth-modal');switchTab(tab||'login');}
+function switchTab(t){document.getElementById('tab-login').classList.toggle('active',t==='login');document.getElementById('tab-signup').classList.toggle('active',t==='signup');document.getElementById('form-login').style.display=t==='login'?'flex':'none';document.getElementById('form-signup').style.display=t==='signup'?'flex':'none';}
+function doLogin(){const email=document.getElementById('login-email').value.trim();const pass=document.getElementById('login-pass').value;const err=document.getElementById('login-err');if(!email||!pass){showErr(err,'Please fill in all fields.');return;}const users=getUsers();if(!users[email]){showErr(err,'No account found. Please sign up.');return;}if(users[email].password!==btoa(pass)){showErr(err,'Incorrect password.');return;}setSession({email,name:users[email].name,plan:users[email].plan||'free'});closeModal('auth-modal');updateNavForUser();showToast('Welcome back, '+users[email].name.split(' ')[0]+'! 👋');}
+function doSignup(){const fname=document.getElementById('su-fname').value.trim();const lname=document.getElementById('su-lname').value.trim();const email=document.getElementById('su-email').value.trim();const phone=document.getElementById('su-phone').value.trim();const pass=document.getElementById('su-pass').value;const err=document.getElementById('su-err');if(!fname||!email||!pass){showErr(err,'Please fill in all required fields.');return;}if(pass.length<6){showErr(err,'Password must be at least 6 characters.');return;}if(!/\S+@\S+\.\S+/.test(email)){showErr(err,'Please enter a valid email address.');return;}const users=getUsers();if(users[email]){showErr(err,'An account with this email already exists.');return;}const name=fname+' '+lname;users[email]={name,phone,password:btoa(pass),plan:'free',scores:[],createdAt:new Date().toISOString()};saveUsers(users);setSession({email,name,plan:'free'});closeModal('auth-modal');updateNavForUser();showToast('Account created! Welcome, '+fname+'! 🎉');}
+function doLogout(){clearSession();closeModal('account-modal');updateNavForUser();showToast('Logged out successfully.');}
+function updateNavForUser(){const s=getSession();const btn=document.querySelector('.btn-nav-login');if(s){btn.textContent='My Account ('+s.name.split(' ')[0]+')';btn.onclick=()=>openAccountModal();}else{btn.textContent=T('nav_login');btn.onclick=()=>openAuth('login');}}
+function openAccountModal(){const s=getSession();if(!s)return;const users=getUsers();const user=users[s.email];const hdr=document.getElementById('acc-header');hdr.innerHTML=`<div class="account-avatar">${s.name[0].toUpperCase()}</div><div><h4>${s.name}</h4><p>${s.email}</p><span class="plan-badge ${s.plan==='pro'?'pro':'free'}">${s.plan==='pro'?'Pro Member':'Free Plan'}</span></div>`;const hist=document.getElementById('acc-history-list');const scores=user&&user.scores||[];if(scores.length===0){hist.innerHTML=`<div class="no-history">No scores saved yet. Run your BizScore calculator and click "Save to Account".</div>`;}else{hist.innerHTML=scores.slice().reverse().map(sc=>`<div class="history-item"><div><div style="font-weight:600;font-size:.9rem">${sc.industry} · ${sc.city}</div><div class="date">${new Date(sc.date).toLocaleDateString('en-IN')}</div></div><div class="score">${sc.score}/100</div></div>`).join('');}const upgradeBtn=document.getElementById('acc-upgrade-btn');if(s.plan==='pro'){upgradeBtn.style.display='none';}else{upgradeBtn.style.display='block';}openModal('account-modal');}
 function showErr(el,msg){el.textContent=msg;el.style.display='block';setTimeout(()=>{el.style.display='none';},4000);}
-
-// ══════════════════════════════════
-// PAYMENT
-// ══════════════════════════════════
-function openPayment(){
-  const s=getSession();
-  if(!s){showToast('Please create an account first to upgrade.');openAuth('signup');return;}
-  document.getElementById('pay-email').value=s.email;
-  openModal('payment-modal');
-}
-function copyUPI(){
-  navigator.clipboard.writeText('8830563455@ybl').then(()=>{showToast('UPI ID copied! 📋');}).catch(()=>{showToast('UPI ID: 8830563455@ybl');});
-}
-function submitPayment(){
-  const txn=document.getElementById('pay-txn').value.trim();
-  const email=document.getElementById('pay-email').value.trim();
-  if(!txn||!email){showToast('Please fill in all fields.');return;}
-  const success=document.getElementById('pay-success');
-  success.style.display='block';
-  // Store pending verification
-  const pending=JSON.parse(localStorage.getItem('bm_pending_pay')||'[]');
-  pending.push({email,txn,timestamp:new Date().toISOString()});
-  localStorage.setItem('bm_pending_pay',JSON.stringify(pending));
-  showToast('Payment submitted! ✅ We\'ll activate Pro within 2 hours.');
-  setTimeout(()=>closeModal('payment-modal'),4000);
-}
-
-// ══════════════════════════════════
-// CALCULATOR — STEP NAVIGATION
-// ══════════════════════════════════
+function openPayment(){const s=getSession();if(!s){showToast('Please create an account first to upgrade.');openAuth('signup');return;}document.getElementById('pay-email').value=s.email;openModal('payment-modal');}
+function copyUPI(){navigator.clipboard.writeText('8830563455@ybl').then(()=>{showToast('UPI ID copied! 📋');}).catch(()=>{showToast('UPI ID: 8830563455@ybl');});}
+function submitPayment(){const txn=document.getElementById('pay-txn').value.trim();const email=document.getElementById('pay-email').value.trim();if(!txn||!email){showToast('Please fill in all fields.');return;}const success=document.getElementById('pay-success');success.style.display='block';const pending=JSON.parse(localStorage.getItem('bm_pending_pay')||'[]');pending.push({email,txn,timestamp:new Date().toISOString()});localStorage.setItem('bm_pending_pay',JSON.stringify(pending));showToast('Payment submitted! ✅ We\'ll activate Pro within 2 hours.');setTimeout(()=>closeModal('payment-modal'),4000);}
 let currentStep=1;
-function nextStep(from){
-  if(from===1){
-    const ind=document.getElementById('f-industry').value;
-    const city=document.getElementById('f-city').value;
-    if(!ind||!city){showToast('Please select industry and city to continue.');return;}
-  }
-  goToStep(from+1);
-}
+function nextStep(from){if(from===1){const ind=document.getElementById('f-industry').value;const city=document.getElementById('f-city').value;if(!ind||!city){showToast('Please select industry and city to continue.');return;}}goToStep(from+1);}
 function prevStep(from){goToStep(from-1);}
-function goToStep(n){
-  currentStep=n;
-  [1,2,3].forEach(i=>{
-    document.getElementById('pane-'+i).classList.toggle('active',i===n);
-    const dot=document.getElementById('dot-'+i);
-    dot.classList.remove('active','done');
-    if(i===n)dot.classList.add('active');
-    else if(i<n)dot.classList.add('done');
-  });
-}
-function resetCalc(){
-  document.getElementById('results-section').style.display='none';
-  document.getElementById('calc-loading').style.display='none';
-  goToStep(1);
-  ['f-industry','f-city','f-stage','f-emp','f-rev','f-rent','f-staff','f-cogs','f-profit','f-mkt'].forEach(id=>{
-    const el=document.getElementById(id);
-    if(el){el.value=el.tagName==='SELECT'?'':'';}
-  });
-}
-
-// ══════════════════════════════════
-// BENCHMARK ENGINE
-// ══════════════════════════════════
-const BENCHMARKS={
-  restaurant:{margin:{good:20,median:14,poor:6},rent:{good:10,median:16,poor:26},staff:{good:20,median:28,poor:38},cogs:{good:30,median:38,poor:52},mkt:{good:2,median:3,poor:6}},
-  retail:{margin:{good:18,median:12,poor:4},rent:{good:8,median:14,poor:22},staff:{good:10,median:18,poor:28},cogs:{good:55,median:65,poor:75},mkt:{good:1,median:2,poor:5}},
-  salon:{margin:{good:28,median:18,poor:8},rent:{good:12,median:18,poor:30},staff:{good:25,median:32,poor:45},cogs:{good:15,median:22,poor:35},mkt:{good:3,median:5,poor:10}},
-  manufacturing:{margin:{good:16,median:10,poor:3},rent:{good:5,median:10,poor:18},staff:{good:18,median:28,poor:40},cogs:{good:45,median:58,poor:72},mkt:{good:1,median:2,poor:5}},
-  pharmacy:{margin:{good:20,median:14,poor:6},rent:{good:10,median:16,poor:26},staff:{good:12,median:20,poor:32},cogs:{good:55,median:62,poor:72},mkt:{good:1,median:2,poor:4}},
-  it_services:{margin:{good:35,median:22,poor:8},rent:{good:5,median:10,poor:18},staff:{good:40,median:55,poor:70},cogs:{good:5,median:12,poor:22},mkt:{good:3,median:6,poor:12}},
-  textile:{margin:{good:18,median:11,poor:3},rent:{good:6,median:12,poor:20},staff:{good:15,median:25,poor:38},cogs:{good:48,median:60,poor:74},mkt:{good:2,median:3,poor:7}},
-  logistics:{margin:{good:14,median:8,poor:2},rent:{good:4,median:8,poor:16},staff:{good:25,median:38,poor:52},cogs:{good:40,median:52,poor:65},mkt:{good:1,median:2,poor:5}},
-  education:{margin:{good:30,median:20,poor:8},rent:{good:8,median:15,poor:25},staff:{good:35,median:48,poor:62},cogs:{good:10,median:18,poor:28},mkt:{good:4,median:7,poor:14}},
-  construction:{margin:{good:18,median:10,poor:2},rent:{good:2,median:5,poor:10},staff:{good:20,median:32,poor:48},cogs:{good:50,median:62,poor:78},mkt:{good:1,median:2,poor:5}},
-  food_processing:{margin:{good:16,median:9,poor:2},rent:{good:5,median:10,poor:18},staff:{good:18,median:28,poor:42},cogs:{good:48,median:60,poor:74},mkt:{good:2,median:3,poor:7}},
-  other:{margin:{good:20,median:12,poor:4},rent:{good:8,median:14,poor:24},staff:{good:18,median:28,poor:42},cogs:{good:40,median:52,poor:66},mkt:{good:2,median:4,poor:8}}
-};
+function goToStep(n){currentStep=n;[1,2,3].forEach(i=>{document.getElementById('pane-'+i).classList.toggle('active',i===n);const dot=document.getElementById('dot-'+i);dot.classList.remove('active','done');if(i===n)dot.classList.add('active');else if(i<n)dot.classList.add('done');});}
+function resetCalc(){document.getElementById('results-section').style.display='none';document.getElementById('calc-loading').style.display='none';goToStep(1);['f-industry','f-city','f-stage','f-emp','f-rev','f-rent','f-staff','f-cogs','f-profit','f-mkt'].forEach(id=>{const el=document.getElementById(id);if(el){el.value='';}});}
+const BENCHMARKS={restaurant:{margin:{good:20,median:14,poor:6},rent:{good:10,median:16,poor:26},staff:{good:20,median:28,poor:38},cogs:{good:30,median:38,poor:52},mkt:{good:2,median:3,poor:6}},retail:{margin:{good:18,median:12,poor:4},rent:{good:8,median:14,poor:22},staff:{good:10,median:18,poor:28},cogs:{good:55,median:65,poor:75},mkt:{good:1,median:2,poor:5}},salon:{margin:{good:28,median:18,poor:8},rent:{good:12,median:18,poor:30},staff:{good:25,median:32,poor:45},cogs:{good:15,median:22,poor:35},mkt:{good:3,median:5,poor:10}},manufacturing:{margin:{good:16,median:10,poor:3},rent:{good:5,median:10,poor:18},staff:{good:18,median:28,poor:40},cogs:{good:45,median:58,poor:72},mkt:{good:1,median:2,poor:5}},pharmacy:{margin:{good:20,median:14,poor:6},rent:{good:10,median:16,poor:26},staff:{good:12,median:20,poor:32},cogs:{good:55,median:62,poor:72},mkt:{good:1,median:2,poor:4}},it_services:{margin:{good:35,median:22,poor:8},rent:{good:5,median:10,poor:18},staff:{good:40,median:55,poor:70},cogs:{good:5,median:12,poor:22},mkt:{good:3,median:6,poor:12}},textile:{margin:{good:18,median:11,poor:3},rent:{good:6,median:12,poor:20},staff:{good:15,median:25,poor:38},cogs:{good:48,median:60,poor:74},mkt:{good:2,median:3,poor:7}},logistics:{margin:{good:14,median:8,poor:2},rent:{good:4,median:8,poor:16},staff:{good:25,median:38,poor:52},cogs:{good:40,median:52,poor:65},mkt:{good:1,median:2,poor:5}},education:{margin:{good:30,median:20,poor:8},rent:{good:8,median:15,poor:25},staff:{good:35,median:48,poor:62},cogs:{good:10,median:18,poor:28},mkt:{good:4,median:7,poor:14}},construction:{margin:{good:18,median:10,poor:2},rent:{good:2,median:5,poor:10},staff:{good:20,median:32,poor:48},cogs:{good:50,median:62,poor:78},mkt:{good:1,median:2,poor:5}},food_processing:{margin:{good:16,median:9,poor:2},rent:{good:5,median:10,poor:18},staff:{good:18,median:28,poor:42},cogs:{good:48,median:60,poor:74},mkt:{good:2,median:3,poor:7}},other:{margin:{good:20,median:12,poor:4},rent:{good:8,median:14,poor:24},staff:{good:18,median:28,poor:42},cogs:{good:40,median:52,poor:66},mkt:{good:2,median:4,poor:8}}};
 const RENT_MULTIPLIER={metro:1.35,tier2:1.0,tier3:0.72};
-const RECOS={
-  restaurant:{rent:"Negotiate rent to below 16% of revenue. Even a 2% drop = ₹{saving}/year saved.",staff:"Restructure shifts using part-time staff during off-peak hours to bring staff ratio to 28%.",margin:"Review menu pricing — most restaurants are underpriced by 8–12% vs customers' willingness to pay.",cogs:"Implement weekly raw material inventory review. Reduce wastage to bring COGS below 38%."},
-  retail:{rent:"If rent exceeds 14% of revenue, explore shifting 500m away — foot traffic rarely justifies premium rent.",staff:"Automate billing and inventory with a POS system to reduce staff dependency by 20–30%.",margin:"Review wholesale pricing with top 3 vendors. Volume commitment discounts alone can add 2–4% margin.",cogs:"COGS above 65% signals either shrinkage or poor purchase pricing. Conduct a full inventory audit."},
-  salon:{rent:"Rent above 18% is the single biggest drain in salons. Consider a revenue-share model with the landlord.",staff:"Introduce commission-based pay for stylists — aligns their incentive with revenue and reduces fixed cost.",margin:"Introduce retail product sales (shampoo, care kits) — adds 8–15% margin with zero additional staff.",cogs:"Source products directly from distributors, not retail — can save 15–20% on product costs."},
-  manufacturing:{rent:"Manufacturing rent above 10% is excessive. Explore industrial parks or SIDCO estates with subsidised space.",staff:"Automate one manual process per quarter. Even basic jigs reduce labour time by 15–25%.",margin:"Review all government MSME schemes — CGTMSE, PLI, TUFS — for your sector. Most manufacturers miss ₹2–8 lakh/year.",cogs:"Join a raw material buying consortium with 3–5 similar businesses to get volume discounts."},
-  it_services:{rent:"IT services can go fully remote — eliminating rent entirely adds 10% directly to margin.",staff:"Staff above 55% of revenue is the warning sign. Productise one offering to reduce service delivery hours.",margin:"Switch at least one client to a retainer model — predictable revenue reduces cost of client acquisition by 40%.",cogs:"Review all SaaS subscriptions quarterly. Most IT businesses have 20–30% unused tool spend."},
-  salon_default:{rent:"Renegotiate lease on renewal for a revenue-share model.",staff:"Introduce tiered commissions for top performers.",margin:"Add retail product lines to boost margin without increasing service load."},
-  other:{rent:"Benchmark your rent against 3 comparable spaces nearby before your next renewal.",staff:"Implement time-tracking for one week to identify your highest-cost inefficiency.",margin:"Review your pricing — most MSMEs have not raised prices in 2+ years despite 15–20% cost inflation."}
-};
-
-function getRecos(industry,metric){
-  const r=RECOS[industry]||RECOS.other;
-  return r[metric]||RECOS.other[metric]||"Review this metric with your CA to identify improvement opportunities.";
-}
-
-function scoreMetric(val,good,median,poor,lowerIsBetter=true){
-  if(lowerIsBetter){
-    if(val<=good)return 100;
-    if(val<=median)return 70+30*(median-val)/(median-good);
-    if(val<=poor)return 30+40*(poor-val)/(poor-median);
-    return Math.max(0,30-(val-poor)*3);
-  }else{
-    if(val>=good)return 100;
-    if(val>=median)return 70+30*(val-median)/(good-median);
-    if(val>=poor)return 30+40*(val-poor)/(median-poor);
-    return Math.max(0,30-(poor-val)*3);
-  }
-}
-
-function calculateScore(){
-  const rev=+document.getElementById('f-rev').value;
-  const rent=+document.getElementById('f-rent').value;
-  const staff=+document.getElementById('f-staff').value;
-  const cogs=+document.getElementById('f-cogs').value;
-  const profit=+document.getElementById('f-profit').value;
-  const mkt=+document.getElementById('f-mkt').value||0;
-  const industry=document.getElementById('f-industry').value;
-  const city=document.getElementById('f-city').value;
-  if(!rev||!rent||!staff||!cogs||!profit){showToast('Please fill in all required fields.');return;}
-
-  goToStep(3);
-  document.getElementById('calc-loading').style.display='block';
-  document.getElementById('results-section').style.display='none';
-
-  setTimeout(()=>{
-    const bm=BENCHMARKS[industry]||BENCHMARKS.other;
-    const rm=RENT_MULTIPLIER[city]||1.0;
-    const adjRent={good:bm.rent.good*rm,median:bm.rent.median*rm,poor:bm.rent.poor*rm};
-
-    const marginPct=Math.round((profit/rev)*100*10)/10;
-    const rentPct=Math.round((rent/rev)*100*10)/10;
-    const staffPct=Math.round((staff/rev)*100*10)/10;
-    const cogsPct=Math.round((cogs/rev)*100*10)/10;
-    const mktPct=mkt>0?Math.round((mkt/rev)*100*10)/10:null;
-
-    const s_margin=scoreMetric(marginPct,bm.margin.good,bm.margin.median,bm.margin.poor,false);
-    const s_rent=scoreMetric(rentPct,adjRent.good,adjRent.median,adjRent.poor,true);
-    const s_staff=scoreMetric(staffPct,bm.staff.good,bm.staff.median,bm.staff.poor,true);
-    const s_cogs=scoreMetric(cogsPct,bm.cogs.good,bm.cogs.median,bm.cogs.poor,true);
-    const s_mkt=mktPct!=null?scoreMetric(mktPct,bm.mkt.good,bm.mkt.median,bm.mkt.poor,false):70;
-
-    const bizScore=Math.round(s_margin*.35+s_rent*.22+s_staff*.20+s_cogs*.18+s_mkt*.05);
-    const scoreColor=bizScore>=75?'#4ade80':bizScore>=50?'#fbbf24':'#f87171';
-    const statusText=bizScore>=75?'Excellent — Top Performer':bizScore>=60?'Good — Above Average':bizScore>=45?'Average — Room to Grow':'Needs Attention — Act Now';
-
-    // Arc animation
-    const arc=document.getElementById('score-arc');
-    const circumference=427;
-    const offset=circumference-(circumference*(bizScore/100));
-    arc.style.stroke=scoreColor;
-    setTimeout(()=>{arc.style.strokeDashoffset=offset;},100);
-
-    // Score counter
-    const disp=document.getElementById('score-display');
-    let c=0;const step=bizScore/40;
-    const t=setInterval(()=>{c=Math.min(c+step,bizScore);disp.textContent=Math.round(c);if(c>=bizScore)clearInterval(t);},40);
-    document.getElementById('score-status').textContent=statusText;
-    document.getElementById('score-status').style.color=scoreColor;
-
-    // Metrics table
-    function statusTag(score){
-      if(score>=75)return '<span class="tag-good">Above Avg</span>';
-      if(score>=45)return '<span class="tag-avg">At Median</span>';
-      return '<span class="tag-bad">Below Avg</span>';
-    }
-    document.getElementById('metrics-body').innerHTML=`
-      <tr><td>Net Margin</td><td>${marginPct}%</td><td>${bm.margin.median}%</td><td>${statusTag(s_margin)}</td></tr>
-      <tr><td>Rent / Revenue</td><td>${rentPct}%</td><td>${Math.round(adjRent.median)}%</td><td>${statusTag(s_rent)}</td></tr>
-      <tr><td>Staff Cost Ratio</td><td>${staffPct}%</td><td>${bm.staff.median}%</td><td>${statusTag(s_staff)}</td></tr>
-      <tr><td>COGS / Revenue</td><td>${cogsPct}%</td><td>${bm.cogs.median}%</td><td>${statusTag(s_cogs)}</td></tr>`;
-
-    // Insights
-    const rentSaving=Math.max(0,rentPct-adjRent.median)*rev*12/100;
-    const staffSaving=Math.max(0,staffPct-bm.staff.median)*rev*12/100;
-    const weakMetric=s_margin<s_rent&&s_margin<s_staff?'Net Margin':s_rent<s_staff?'Rent':staffPct>bm.staff.median*1.1?'Staff Cost':'COGS';
-    const strongMetric=s_margin>s_rent&&s_margin>s_staff?'Net Margin':s_rent>s_staff?'Rent Ratio':'Staff Efficiency';
-    document.getElementById('insights-grid').innerHTML=`
-      <div class="insight-card"><div class="ic-label">💰 Biggest Saving Opportunity</div><div class="ic-val">${rentSaving>staffSaving?'Reduce rent to industry median':'Optimise staff cost'}<br>≈ ₹${Math.round(Math.max(rentSaving,staffSaving)/1000)*1000}/year</div></div>
-      <div class="insight-card"><div class="ic-label">💪 Your Strongest Metric</div><div class="ic-val">${strongMetric} is your competitive advantage. Maintain it.</div></div>
-      <div class="insight-card"><div class="ic-label">⚡ 30-Day Quick Win</div><div class="ic-val">Focus on ${weakMetric} first — it has the highest impact on your BizScore.</div></div>`;
-
-    // Recommendations
-    const scores_map=[['margin',s_margin],['rent',s_rent],['staff',s_staff],['cogs',s_cogs]];
-    scores_map.sort((a,b)=>a[1]-b[1]);
-    const recos=scores_map.slice(0,3).map((m,i)=>{
-      let reco=getRecos(industry,m[0]);
-      const saving=m[0]==='rent'?Math.round(rentSaving/1000)*1000:m[0]==='staff'?Math.round(staffSaving/1000)*1000:0;
-      reco=reco.replace('{saving}',saving>0?saving:'30,000+');
-      return `<div class="reco-item"><div class="ri-num">${i+1}</div><div class="ri-text">${reco}</div></div>`;
-    }).join('');
-    document.getElementById('reco-list').innerHTML=recos;
-
-    // Premium notice for free users
-    const session=getSession();
-    document.getElementById('premium-notice').style.display=(!session||session.plan!=='pro')?'block':'none';
-
-    // Store latest score for save
-    window._lastScore={score:bizScore,industry,city,date:new Date().toISOString()};
-
-    document.getElementById('calc-loading').style.display='none';
-    document.getElementById('results-section').style.display='block';
-  },1200);
-}
-
-function saveScore(){
-  const s=getSession();
-  if(!s){showToast('Please login or create an account to save your score.');openAuth('login');return;}
-  if(!window._lastScore){showToast('Calculate your BizScore first.');return;}
-  const users=getUsers();
-  if(!users[s.email].scores)users[s.email].scores=[];
-  users[s.email].scores.push(window._lastScore);
-  saveUsers(users);
-  showToast('BizScore saved to your account! 📊');
-}
-
-function shareWhatsApp(){
-  const score=window._lastScore;
-  const msg=score?`I just checked my BizScore™ on BizMirror and scored ${score.score}/100!\n\nFind out how your business compares: bizmirror.netlify.app`:'Check your BizScore for free: bizmirror.netlify.app';
-  window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');
-}
-
-// ══════════════════════════════════
-// TOAST
-// ══════════════════════════════════
-function showToast(msg){
-  const t=document.getElementById('toast');
-  t.textContent=msg;t.classList.add('show');
-  setTimeout(()=>t.classList.remove('show'),3500);
-}
-
-// ══════════════════════════════════
-// INIT
-// ══════════════════════════════════
-document.addEventListener('DOMContentLoaded',()=>{
-  const savedLang=localStorage.getItem('bm_lang')||'en';
-  document.getElementById('lang-select').value=savedLang;
-  if(savedLang!=='en')setLang(savedLang);
-  updateNavForUser();
-});
+const RECOS={restaurant:{rent:"Negotiate rent to below 16% of revenue. Even a 2% drop = ₹{saving}/year saved.",staff:"Restructure shifts using part-time staff during off-peak hours to bring staff ratio to 28%.",margin:"Review menu pricing — most restaurants are underpriced by 8–12% vs customers' willingness to pay.",cogs:"Implement weekly raw material inventory review. Reduce wastage to bring COGS below 38%."},retail:{rent:"If rent exceeds 14% of revenue, explore shifting 500m away — foot traffic rarely justifies premium rent.",staff:"Automate billing and inventory with a POS system to reduce staff dependency by 20–30%.",margin:"Review wholesale pricing with top 3 vendors. Volume commitment discounts alone can add 2–4% margin.",cogs:"COGS above 65% signals either shrinkage or poor purchase pricing. Conduct a full inventory audit."},salon:{rent:"Rent above 18% is the single biggest drain in salons. Consider a revenue-share model with the landlord.",staff:"Introduce commission-based pay for stylists — aligns their incentive with revenue and reduces fixed cost.",margin:"Introduce retail product sales (shampoo, care kits) — adds 8–15% margin with zero additional staff.",cogs:"Source products directly from distributors, not retail — can save 15–20% on product costs."},manufacturing:{rent:"Manufacturing rent above 10% is excessive. Explore industrial parks or SIDCO estates with subsidised space.",staff:"Automate one manual process per quarter. Even basic jigs reduce labour time by 15–25%.",margin:"Review all government MSME schemes — CGTMSE, PLI, TUFS — for your sector. Most manufacturers miss ₹2–8 lakh/year.",cogs:"Join a raw material buying consortium with 3–5 similar businesses to get volume discounts."},it_services:{rent:"IT services can go fully remote — eliminating rent entirely adds 10% directly to margin.",staff:"Staff above 55% of revenue is the warning sign. Productise one offering to reduce service delivery hours.",margin:"Switch at least one client to a retainer model — predictable revenue reduces cost of client acquisition by 40%.",cogs:"Review all SaaS subscriptions quarterly. Most IT businesses have 20–30% unused tool spend."},other:{rent:"Benchmark your rent against 3 comparable spaces nearby before your next renewal.",staff:"Implement time-tracking for one week to identify your highest-cost inefficiency.",margin:"Review your pricing — most MSMEs have not raised prices in 2+ years despite 15–20% cost inflation."}};
+function getRecos(industry,metric){const r=RECOS[industry]||RECOS.other;return r[metric]||RECOS.other[metric]||"Review this metric with your CA to identify improvement opportunities.";}
+function scoreMetric(val,good,median,poor,lowerIsBetter=true){if(lowerIsBetter){if(val<=good)return 100;if(val<=median)return 70+30*(median-val)/(median-good);if(val<=poor)return 30+40*(poor-val)/(poor-median);return Math.max(0,30-(val-poor)*3);}else{if(val>=good)return 100;if(val>=median)return 70+30*(val-median)/(good-median);if(val>=poor)return 30+40*(val-poor)/(median-poor);return Math.max(0,30-(poor-val)*3);}}
+function calculateScore(){const rev=+document.getElementById('f-rev').value;const rent=+document.getElementById('f-rent').value;const staff=+document.getElementById('f-staff').value;const cogs=+document.getElementById('f-cogs').value;const profit=+document.getElementById('f-profit').value;const mkt=+document.getElementById('f-mkt').value||0;const industry=document.getElementById('f-industry').value;const city=document.getElementById('f-city').value;if(!rev||!rent||!staff||!cogs||!profit){showToast('Please fill in all required fields.');return;}goToStep(3);document.getElementById('calc-loading').style.display='block';document.getElementById('results-section').style.display='none';setTimeout(()=>{const bm=BENCHMARKS[industry]||BENCHMARKS.other;const rm=RENT_MULTIPLIER[city]||1.0;const adjRent={good:bm.rent.good*rm,median:bm.rent.median*rm,poor:bm.rent.poor*rm};const marginPct=Math.round((profit/rev)*100*10)/10;const rentPct=Math.round((rent/rev)*100*10)/10;const staffPct=Math.round((staff/rev)*100*10)/10;const cogsPct=Math.round((cogs/rev)*100*10)/10;const mktPct=mkt>0?Math.round((mkt/rev)*100*10)/10:null;const s_margin=scoreMetric(marginPct,bm.margin.good,bm.margin.median,bm.margin.poor,false);const s_rent=scoreMetric(rentPct,adjRent.good,adjRent.median,adjRent.poor,true);const s_staff=scoreMetric(staffPct,bm.staff.good,bm.staff.median,bm.staff.poor,true);const s_cogs=scoreMetric(cogsPct,bm.cogs.good,bm.cogs.median,bm.cogs.poor,true);const s_mkt=mktPct!=null?scoreMetric(mktPct,bm.mkt.good,bm.mkt.median,bm.mkt.poor,false):70;const bizScore=Math.round(s_margin*.35+s_rent*.22+s_staff*.20+s_cogs*.18+s_mkt*.05);const scoreColor=bizScore>=75?'#4ade80':bizScore>=50?'#fbbf24':'#f87171';const statusText=bizScore>=75?'Excellent — Top Performer':bizScore>=60?'Good — Above Average':bizScore>=45?'Average — Room to Grow':'Needs Attention — Act Now';const arc=document.getElementById('score-arc');const circumference=427;const offset=circumference-(circumference*(bizScore/100));arc.style.stroke=scoreColor;setTimeout(()=>{arc.style.strokeDashoffset=offset;},100);const disp=document.getElementById('score-display');let c=0;const step=bizScore/40;const t=setInterval(()=>{c=Math.min(c+step,bizScore);disp.textContent=Math.round(c);if(c>=bizScore)clearInterval(t);},40);document.getElementById('score-status').textContent=statusText;document.getElementById('score-status').style.color=scoreColor;function statusTag(score){if(score>=75)return '<span class="tag-good">Above Avg</span>';if(score>=45)return '<span class="tag-avg">At Median</span>';return '<span class="tag-bad">Below Avg</span>';}document.getElementById('metrics-body').innerHTML=`<tr><td>Net Margin</td><td>${marginPct}%</td><td>${bm.margin.median}%</td><td>${statusTag(s_margin)}</td></tr><tr><td>Rent / Revenue</td><td>${rentPct}%</td><td>${Math.round(adjRent.median)}%</td><td>${statusTag(s_rent)}</td></tr><tr><td>Staff Cost Ratio</td><td>${staffPct}%</td><td>${bm.staff.median}%</td><td>${statusTag(s_staff)}</td></tr><tr><td>COGS / Revenue</td><td>${cogsPct}%</td><td>${bm.cogs.median}%</td><td>${statusTag(s_cogs)}</td></tr>`;const rentSaving=Math.max(0,rentPct-adjRent.median)*rev*12/100;const staffSaving=Math.max(0,staffPct-bm.staff.median)*rev*12/100;const weakMetric=s_margin<s_rent&&s_margin<s_staff?'Net Margin':s_rent<s_staff?'Rent':'Staff Cost';const strongMetric=s_margin>s_rent&&s_margin>s_staff?'Net Margin':s_rent>s_staff?'Rent Ratio':'Staff Efficiency';document.getElementById('insights-grid').innerHTML=`<div class="insight-card"><div class="ic-label">💰 Biggest Saving Opportunity</div><div class="ic-val">${rentSaving>staffSaving?'Reduce rent to industry median':'Optimise staff cost'}<br>≈ ₹${Math.round(Math.max(rentSaving,staffSaving)/1000)*1000}/year</div></div><div class="insight-card"><div class="ic-label">💪 Your Strongest Metric</div><div class="ic-val">${strongMetric} is your competitive advantage. Maintain it.</div></div><div class="insight-card"><div class="ic-label">⚡ 30-Day Quick Win</div><div class="ic-val">Focus on ${weakMetric} first — it has the highest impact on your BizScore.</div></div>`;const scores_map=[['margin',s_margin],['rent',s_rent],['staff',s_staff],['cogs',s_cogs]];scores_map.sort((a,b)=>a[1]-b[1]);const recos=scores_map.slice(0,3).map((m,i)=>{let reco=getRecos(industry,m[0]);const saving=m[0]==='rent'?Math.round(rentSaving/1000)*1000:m[0]==='staff'?Math.round(staffSaving/1000)*1000:0;reco=reco.replace('{saving}',saving>0?saving:'30,000+');return `<div class="reco-item"><div class="ri-num">${i+1}</div><div class="ri-text">${reco}</div></div>`;}).join('');document.getElementById('reco-list').innerHTML=recos;const session=getSession();document.getElementById('premium-notice').style.display=(!session||session.plan!=='pro')?'block':'none';window._lastScore={score:bizScore,industry,city,date:new Date().toISOString()};document.getElementById('calc-loading').style.display='none';document.getElementById('results-section').style.display='block';},1200);}
+function saveScore(){const s=getSession();if(!s){showToast('Please login or create an account to save your score.');openAuth('login');return;}if(!window._lastScore){showToast('Calculate your BizScore first.');return;}const users=getUsers();if(!users[s.email].scores)users[s.email].scores=[];users[s.email].scores.push(window._lastScore);saveUsers(users);showToast('BizScore saved to your account! 📊');}
+function shareWhatsApp(){const score=window._lastScore;const msg=score?`I just checked my BizScore™ on BizMirror and scored ${score.score}/100!\n\nFind out how your business compares: bizmirror.netlify.app`:'Check your BizScore for free: bizmirror.netlify.app';window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3500);}
+document.addEventListener('DOMContentLoaded',()=>{const savedLang=localStorage.getItem('bm_lang')||'en';document.getElementById('lang-select').value=savedLang;if(savedLang!=='en')setLang(savedLang);updateNavForUser();});
 </script>
 </body>
 </html>
